@@ -5,7 +5,7 @@ title: Networking Basics
 phase: 01 Foundation
 status: not-started
 date: 01.12.2026
-duration_minutes:
+duration_minutes: +- 1.5 hours
 confidence: 0
 priority: support-80
 tags:
