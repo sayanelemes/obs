@@ -1,14 +1,16 @@
 ---
 type: daily
-day: 03
-title: "IP and Routing"
-phase: "01 Foundation"
+day: 3
+title: IP and Routing
+phase: 01 Foundation
 status: not-started
 date:
 duration_minutes:
 confidence: 0
 priority: core-20
-tags: [pentesting/daily, pentesting]
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
 # День 03 — IP and Routing
