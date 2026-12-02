@@ -2,10 +2,10 @@
 type: portfolio
 tags: [pentesting, portfolio]
 ---
-``
+
 # Portfolio Checklist
 
-- [ ] Создать GitHub-репозиторий `90-days-of-pentesting`
+- [x] Создать GitHub-репозиторий `90-days-of-pentesting`
 - [ ] Добавить README с описанием программы
 - [ ] Добавить безопасные учебные Python-инструменты
 - [ ] Добавить конспекты по Networking
