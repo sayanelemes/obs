@@ -3,65 +3,54 @@ type: daily
 day: 45
 title: "Password Reset and MFA"
 phase: "03 Web Pentesting"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 9
 priority: support-80
-tags: [pentesting/daily, pentesting]
+minutes: 30
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 45 — Password Reset and MFA
+# Занятие 45 — Password Reset and MFA
 
 > [!abstract] Тема
-> **Восстановление пароля и MFA**
+> **Восстановление пароля и MFA** · ~30 мин · Support
 
-## Цель дня
-Безопасный reset flow, одноразовые токены, MFA и ограничения попыток.
+## 1. Английский · 5 мин
+- **reset** — сбросить
+- **one-time** — одноразовый
+- **factor** — фактор
+- **recovery** — восстановление
+- **link** — ссылка
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *A reset link must work only once and expire quickly.*
 
-## Практическое задание
+## 2. Источник · 8–10 мин
+⭐ [owasp.org](https://owasp.org/www-project-web-security-testing-guide/)
+
+## 3. Практика · 15 мин
 Разбери сценарий восстановления пароля и предложи безопасную реализацию.
 
-> **Приоритет Support (80%):** Вспомогательная / закрепляющая тема. Изучи главный источник (`⭐ [80/20 Core]`), выполни базовую практику и переходи дальше, если тема ясна.
+**Готово, когда:** Чек-лист password reset.
 
-## Ожидаемый результат
-Чек-лист password reset.
+*Обычный день: базовой практики достаточно. Если тема уже понятна, можно закончить раньше.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [owasp.org](https://owasp.org/www-project-web-security-testing-guide/)
-- [cheatsheetseries.owasp.org](https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Безопасный reset flow, одноразовые токены, MFA и ограничения попыток.
+>
+> - [cheatsheetseries.owasp.org](https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 44 - Authentication Testing|Занятие 44]] · [[Week 09 Review|Неделя 09]] · [[Day 46 - Session Management|Занятие 46]] →

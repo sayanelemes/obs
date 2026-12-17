@@ -1,38 +1,54 @@
 ---
 type: weekly-review
 week: 12
-days: "78-84"
-status: not-started
+sessions: "56-60"
+done: false
 tags: [pentesting/review]
 ---
 
-# Неделя 12 — дни 78–84
+# Неделя 12 — занятия 56–60
 
-## Дневные заметки
-- [[Day 78 - Final Project Setup]]
-- [[Day 79 - Final Project Methodology]]
-- [[Day 80 - Final Project Recon]]
-- [[Day 81 - Final Project Authentication]]
-- [[Day 82 - Final Project Access Control]]
-- [[Day 83 - Final Project Input Handling]]
-- [[Day 84 - Final Project API]]
+> [!tip] 5 минут после пятого занятия недели. Ничего длинного не пиши.
 
-## Итоги
-- Завершено дней:
-- Потрачено часов:
-- Выполнено лабораторных:
-- Средняя уверенность (0–5):
+## Занятия недели
+- [[Day 56 - Path Traversal]]
+- [[Day 57 - Path Canonicalization]]
+- [[Day 58 - Path Traversal Practice]]
+- [[Day 59 - API Security Fundamentals]]
+- [[Day 60 - JWT Security]]
 
-## Что усвоил
--
+## Повтори слова недели · 5 мин
+Закрой правую колонку рукой и вспомни перевод.
 
-## Что было сложно
--
+| English | Русский |
+|---|---|
+| traversal | обход каталогов |
+| path | путь |
+| parent directory | родительская папка |
+| access | получить доступ |
+| sensitive | чувствительный, важный |
+| normalize | привести к единому виду |
+| canonical | канонический |
+| resolve | разрешить (путь) |
+| base directory | базовая папка |
+| reject | отклонить |
+| payload | полезная нагрузка (строка для теста) |
+| test case | тест-кейс |
+| encoding | кодировка |
+| result | результат |
+| write up | описать |
+| API | программный интерфейс |
+| risk | риск |
+| property | свойство, поле объекта |
+| consumption | потребление |
+| broken | сломанный, нарушенный |
+| signature | подпись |
+| algorithm | алгоритм |
+| issuer | кто выдал |
+| audience | для кого выдан |
+| expiration | срок действия |
 
-## Что повторить
-- [ ] 
+## Итог
+- **Что повторить:** 
 
-## План на следующую неделю
-- [ ] 
-- [ ] 
-- [ ]
+Поставь галочку `done` в свойствах.

@@ -3,65 +3,54 @@ type: daily
 day: 17
 title: "HTTP Headers"
 phase: "01 Foundation"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 4
 priority: support-80
-tags: [pentesting/daily, pentesting]
+minutes: 30
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 17 — HTTP Headers
+# Занятие 17 — HTTP Headers
 
 > [!abstract] Тема
-> **HTTP заголовки**
+> **HTTP заголовки** · ~30 мин · Support
 
-## Цель дня
-Host, User-Agent, Authorization, Content-Type, Cookie, Origin, Referer.
+## 1. Английский · 5 мин
+- **header** — заголовок
+- **value** — значение
+- **content type** — тип содержимого
+- **origin** — источник запроса
+- **user agent** — данные о браузере
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *The Content-Type header tells the server the format of the data.*
 
-## Практическое задание
+## 2. Источник · 8–10 мин
+⭐ [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers)
+
+## 3. Практика · 15 мин
 Изучи headers запроса и ответа в DevTools или Burp на локальном приложении.
 
-> **Приоритет Support (80%):** Вспомогательная / закрепляющая тема. Изучи главный источник (`⭐ [80/20 Core]`), выполни базовую практику и переходи дальше, если тема ясна.
+**Готово, когда:** Разобранный HTTP-запрос.
 
-## Ожидаемый результат
-Разобранный HTTP-запрос.
+*Обычный день: базовой практики достаточно. Если тема уже понятна, можно закончить раньше.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers)
-- [portswigger.net](https://portswigger.net/burp/documentation)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Host, User-Agent, Authorization, Content-Type, Cookie, Origin, Referer.
+>
+> - [portswigger.net](https://portswigger.net/burp/documentation)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 16 - HTTP Methods and Status Codes|Занятие 16]] · [[Week 04 Review|Неделя 04]] · [[Day 18 - Cookies and Sessions|Занятие 18]] →

@@ -1,38 +1,54 @@
 ---
 type: weekly-review
 week: 3
-days: "15-21"
-status: not-started
+sessions: "11-15"
+done: false
 tags: [pentesting/review]
 ---
 
-# Неделя 03 — дни 15–21
+# Неделя 03 — занятия 11–15
 
-## Дневные заметки
+> [!tip] 5 минут после пятого занятия недели. Ничего длинного не пиши.
+
+## Занятия недели
+- [[Day 11 - Linux Permissions]]
+- [[Day 12 - Processes and Services]]
+- [[Day 13 - Linux Networking]]
+- [[Day 14 - Linux Practice]]
 - [[Day 15 - How the Web Works]]
-- [[Day 16 - HTTP Methods and Status Codes]]
-- [[Day 17 - HTTP Headers]]
-- [[Day 18 - Cookies and Sessions]]
-- [[Day 19 - REST API Fundamentals]]
-- [[Day 20 - Authentication Fundamentals]]
-- [[Day 21 - Web Fundamentals Review]]
 
-## Итоги
-- Завершено дней:
-- Потрачено часов:
-- Выполнено лабораторных:
-- Средняя уверенность (0–5):
+## Повтори слова недели · 5 мин
+Закрой правую колонку рукой и вспомни перевод.
 
-## Что усвоил
--
+| English | Русский |
+|---|---|
+| permission | право доступа |
+| owner | владелец |
+| group | группа |
+| read / write / execute | чтение / запись / запуск |
+| grant | выдать (право) |
+| process | процесс |
+| running | запущенный, работающий |
+| log | журнал |
+| start / stop | запустить / остановить |
+| kill | принудительно завершить |
+| ping | проверить связь |
+| trace | отследить путь |
+| socket | сокет |
+| remote | удалённый |
+| download | скачать |
+| level | уровень |
+| practice | практика, тренироваться |
+| hint | подсказка |
+| solve | решить |
+| password | пароль |
+| client | клиент |
+| server | сервер |
+| request | запрос |
+| response | ответ |
+| database | база данных |
 
-## Что было сложно
--
+## Итог
+- **Что повторить:** 
 
-## Что повторить
-- [ ] 
-
-## План на следующую неделю
-- [ ] 
-- [ ] 
-- [ ]
+Поставь галочку `done` в свойствах.

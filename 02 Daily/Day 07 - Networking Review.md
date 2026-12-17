@@ -1,70 +1,59 @@
 ---
 type: daily
-day: 07
+day: 7
 title: "Networking Review"
 phase: "01 Foundation"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 2
 priority: support-80
-tags: [pentesting/daily, pentesting]
+minutes: 30
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 07 — Networking Review
+# Занятие 07 — Networking Review
 
 > [!abstract] Тема
-> **Повторение сетей**
+> **Повторение сетей** · ~30 мин · Support
 
-## Цель дня
-Повтори IP, DNS, TCP/UDP, порты, маршрутизацию и TLS.
+## 1. Английский · 5 мин
+- **review** — повторение, обзор
+- **gap** — пробел (в знаниях)
+- **explain** — объяснять
+- **capture** — запись трафика
+- **filter** — фильтр
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *I found a gap in my knowledge, so I will review DNS again.*
 
-## Практическое задание
+## 2. Источник · 8–10 мин
+⭐ [www.wireshark.org](https://www.wireshark.org/docs/)
+
+## 3. Практика · 15 мин
 Ответь на контрольные вопросы без конспекта; найди DNS и TCP в PCAP.
 
-> **Приоритет Support (80%):** Вспомогательная / закрепляющая тема. Изучи главный источник (`⭐ [80/20 Core]`), выполни базовую практику и переходи дальше, если тема ясна.
+**Готово, когда:** Самопроверка и список пробелов.
 
-## Ожидаемый результат
-Самопроверка и список пробелов.
+*Обычный день: базовой практики достаточно. Если тема уже понятна, можно закончить раньше.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [www.wireshark.org](https://www.wireshark.org/docs/)
-- [www.professormesser.com](https://www.professormesser.com/)
-- [Professor Messer's N10-009 Playlist (Оригинал)](https://www.youtube.com/watch?v=k7IOn3TiUc8&list=PLG49S3nxzAnl_tQe3kvnmeMid0mjF8Le8)
-- [Professor Messer's SY0-701 Playlist (Оригинал)](https://www.youtube.com/watch?v=KiEptGbnEBc&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv)
-- [Pete Zerger's SY0-701 Playlist (Оригинал — альтернатива)](https://www.youtube.com/watch?v=1E7pI7PB4KI&list=PL7XJSuT7Dq_UDJgYoQGIW9viwM5hc4C7n)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Повтори IP, DNS, TCP/UDP, порты, маршрутизацию и TLS.
+>
+> - [www.professormesser.com](https://www.professormesser.com/)
+> - [Professor Messer's N10-009 Playlist (Оригинал)](https://www.youtube.com/watch?v=k7IOn3TiUc8&list=PLG49S3nxzAnl_tQe3kvnmeMid0mjF8Le8)
+> - [Professor Messer's SY0-701 Playlist (Оригинал)](https://www.youtube.com/watch?v=KiEptGbnEBc&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv)
+> - [Pete Zerger's SY0-701 Playlist (Оригинал — альтернатива)](https://www.youtube.com/watch?v=1E7pI7PB4KI&list=PL7XJSuT7Dq_UDJgYoQGIW9viwM5hc4C7n)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 06 - TCP UDP and TLS|Занятие 06]] · [[Week 02 Review|Неделя 02]] · [[Day 08 - Linux Filesystem|Занятие 08]] →

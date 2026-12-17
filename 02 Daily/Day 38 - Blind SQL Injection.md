@@ -3,65 +3,54 @@ type: daily
 day: 38
 title: "Blind SQL Injection"
 phase: "03 Web Pentesting"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 8
 priority: support-80
-tags: [pentesting/daily, pentesting]
+minutes: 30
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 38 — Blind SQL Injection
+# Занятие 38 — Blind SQL Injection
 
 > [!abstract] Тема
-> **Blind SQLi**
+> **Blind SQLi** · ~30 мин · Support
 
-## Цель дня
-Boolean-based и time-based концепции, наблюдаемые различия.
+## 1. Английский · 5 мин
+- **blind** — слепой (без видимого вывода)
+- **condition** — условие
+- **true / false** — истина / ложь
+- **delay** — задержка
+- **observe** — наблюдать
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *In blind SQLi you observe small differences in the response.*
 
-## Практическое задание
+## 2. Источник · 8–10 мин
+⭐ [portswigger.net](https://portswigger.net/web-security/sql-injection/blind)
+
+## 3. Практика · 15 мин
 Изучи и реши подходящую лабораторию PortSwigger.
 
-> **Приоритет Support (80%):** Вспомогательная / закрепляющая тема. Изучи главный источник (`⭐ [80/20 Core]`), выполни базовую практику и переходи дальше, если тема ясна.
+**Готово, когда:** Заметка о blind SQLi.
 
-## Ожидаемый результат
-Заметка о blind SQLi.
+*Обычный день: базовой практики достаточно. Если тема уже понятна, можно закончить раньше.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [portswigger.net](https://portswigger.net/web-security/sql-injection/blind)
-- [portswigger.net](https://portswigger.net/web-security/all-labs#sql-injection)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Boolean-based и time-based концепции, наблюдаемые различия.
+>
+> - [portswigger.net](https://portswigger.net/web-security/all-labs#sql-injection)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 37 - SQLi Error and UNION Concepts|Занятие 37]] · [[Week 08 Review|Неделя 08]] · [[Day 39 - SQL Injection Prevention|Занятие 39]] →

@@ -3,65 +3,54 @@ type: daily
 day: 43
 title: "XSS Prevention"
 phase: "03 Web Pentesting"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 9
 priority: support-80
-tags: [pentesting/daily, pentesting]
+minutes: 30
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 43 — XSS Prevention
+# Занятие 43 — XSS Prevention
 
 > [!abstract] Тема
-> **Output encoding и CSP**
+> **Output encoding и CSP** · ~30 мин · Support
 
-## Цель дня
-Контекстное кодирование, sanitization и Content Security Policy.
+## 1. Английский · 5 мин
+- **policy** — политика, правило
+- **allow** — разрешить
+- **block** — заблокировать
+- **cheat sheet** — шпаргалка
+- **trusted** — доверенный
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *A Content Security Policy blocks scripts from untrusted sources.*
 
-## Практическое задание
+## 2. Источник · 8–10 мин
+⭐ [cheatsheetseries.owasp.org](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)
+
+## 3. Практика · 15 мин
 Изучи OWASP Cheat Sheet и предложи исправления для учебного кода.
 
-> **Приоритет Support (80%):** Вспомогательная / закрепляющая тема. Изучи главный источник (`⭐ [80/20 Core]`), выполни базовую практику и переходи дальше, если тема ясна.
+**Готово, когда:** Рекомендации разработчику.
 
-## Ожидаемый результат
-Рекомендации разработчику.
+*Обычный день: базовой практики достаточно. Если тема уже понятна, можно закончить раньше.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [cheatsheetseries.owasp.org](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)
-- [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Контекстное кодирование, sanitization и Content Security Policy.
+>
+> - [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 42 - DOM XSS|Занятие 42]] · [[Week 09 Review|Неделя 09]] · [[Day 44 - Authentication Testing|Занятие 44]] →

@@ -3,64 +3,53 @@ type: daily
 day: 74
 title: "Active Directory Objects"
 phase: "04 Infrastructure"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 15
 priority: support-80
-tags: [pentesting/daily, pentesting]
+minutes: 30
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 74 — Active Directory Objects
+# Занятие 74 — Active Directory Objects
 
 > [!abstract] Тема
-> **Users, groups, OUs и GPO**
+> **Users, groups, OUs и GPO** · ~30 мин · Support
 
-## Цель дня
-Объекты AD, Organizational Units и Group Policy.
+## 1. Английский · 5 мин
+- **organizational unit** — подразделение (OU)
+- **group policy** — групповая политика
+- **apply** — применить
+- **member** — участник
+- **structure** — структура
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *A group policy applies settings to all computers in an OU.*
 
-## Практическое задание
+## 2. Источник · 8–10 мин
+⭐ [learn.microsoft.com](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/understanding-the-active-directory-logical-model)
+
+## 3. Практика · 15 мин
 Составь словарь терминов и пример организационной структуры.
 
-> **Приоритет Support (80%):** Вспомогательная / закрепляющая тема. Изучи главный источник (`⭐ [80/20 Core]`), выполни базовую практику и переходи дальше, если тема ясна.
+**Готово, когда:** Словарь AD.
 
-## Ожидаемый результат
-Словарь AD.
+*Обычный день: базовой практики достаточно. Если тема уже понятна, можно закончить раньше.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [learn.microsoft.com](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/understanding-the-active-directory-logical-model)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Объекты AD, Organizational Units и Group Policy.
+>
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 73 - Active Directory Basics|Занятие 73]] · [[Week 15 Review|Неделя 15]] · [[Day 75 - Active Directory Security|Занятие 75]] →

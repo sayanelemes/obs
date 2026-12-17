@@ -3,69 +3,58 @@ type: daily
 day: 31
 title: "Python for Security"
 phase: "02 Recon and Tools"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 7
 priority: support-80
-tags: [pentesting/daily, pentesting]
+minutes: 30
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 31 — Python for Security
+# Занятие 31 — Python for Security
 
 > [!abstract] Тема
-> **Python requests и JSON**
+> **Python requests и JSON** · ~30 мин · Support
 
-## Цель дня
-requests, json, argparse, pathlib и обработка HTTP.
+## 1. Английский · 5 мин
+- **library** — библиотека
+- **parse** — разобрать (данные)
+- **script** — скрипт
+- **install** — установить
+- **import** — импортировать
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *I wrote a short script that parses the JSON response.*
 
-## Практическое задание
+## 2. Источник · 8–10 мин
+⭐ [docs.python.org](https://docs.python.org/3/tutorial/)
+
+## 3. Практика · 15 мин
 Отправь GET к localhost или учебному API; распарси JSON.
 
-> **Приоритет Support (80%):** Вспомогательная / закрепляющая тема. Изучи главный источник (`⭐ [80/20 Core]`), выполни базовую практику и переходи дальше, если тема ясна.
+**Готово, когда:** Небольшой Python-скрипт.
 
-## Ожидаемый результат
-Небольшой Python-скрипт.
+*Обычный день: базовой практики достаточно. Если тема уже понятна, можно закончить раньше.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [docs.python.org](https://docs.python.org/3/tutorial/)
-- [requests.readthedocs.io](https://requests.readthedocs.io/en/latest/)
-- [freeCodeCamp — Learn Python - Full Course for Beginners (Оригинал)](https://www.youtube.com/watch?v=rfscVS0vtbw)
-- [Codecademy — Learn Python Track (Оригинал)](https://codecademy.com/learn/learn-python)
-- [SoloLearn — Python Tutorial (Оригинал)](https://sololearn.com/Course/Python/)
-- [Learn Python the Hard Way (Оригинал)](https://learnpythonthehardway.org)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> requests, json, argparse, pathlib и обработка HTTP.
+>
+> - [requests.readthedocs.io](https://requests.readthedocs.io/en/latest/)
+> - [freeCodeCamp — Learn Python - Full Course for Beginners (Оригинал)](https://www.youtube.com/watch?v=rfscVS0vtbw)
+> - [Codecademy — Learn Python Track (Оригинал)](https://codecademy.com/learn/learn-python)
+> - [SoloLearn — Python Tutorial (Оригинал)](https://sololearn.com/Course/Python/)
+> - [Learn Python the Hard Way (Оригинал)](https://learnpythonthehardway.org)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 30 - Content Discovery|Занятие 30]] · [[Week 07 Review|Неделя 07]] · [[Day 32 - Python HTTP Analyzer|Занятие 32]] →

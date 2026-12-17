@@ -3,65 +3,54 @@ type: daily
 day: 40
 title: "XSS Fundamentals"
 phase: "03 Web Pentesting"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 8
 priority: core-20
-tags: [pentesting/daily, pentesting]
+minutes: 40
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 40 — XSS Fundamentals
+# Занятие 40 — XSS Fundamentals
 
 > [!abstract] Тема
-> **Reflected, Stored и DOM XSS**
+> **Reflected, Stored и DOM XSS** · ~40 мин · ⭐ Core
 
-## Цель дня
-Различия типов XSS, контексты и последствия.
+## 1. Английский · 5 мин
+- **script** — скрипт
+- **reflected** — отражённый
+- **stored** — хранимый
+- **execute** — выполнить
+- **victim** — жертва
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *Stored XSS runs every time a victim opens the page.*
 
-## Практическое задание
+## 2. Источник · 10 мин
+⭐ [portswigger.net](https://portswigger.net/web-security/cross-site-scripting)
+
+## 3. Практика · 25 мин
 Пройди вводную XSS-лабораторию в PortSwigger.
 
-> **Приоритет Core (20%):** Ключевой навык программы. Отведи 20–30% времени на главный источник (`⭐ [80/20 Core]`) и 70–80% времени на выполнение этого практического задания руками.
+**Готово, когда:** Схема трёх типов XSS.
 
-## Ожидаемый результат
-Схема трёх типов XSS.
+*Главный день: доведи практику до результата, даже если источник читал бегло.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [portswigger.net](https://portswigger.net/web-security/cross-site-scripting)
-- [portswigger.net](https://portswigger.net/web-security/all-labs#cross-site-scripting)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Различия типов XSS, контексты и последствия.
+>
+> - [portswigger.net](https://portswigger.net/web-security/all-labs#cross-site-scripting)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 39 - SQL Injection Prevention|Занятие 39]] · [[Week 08 Review|Неделя 08]] · [[Day 41 - XSS Contexts|Занятие 41]] →

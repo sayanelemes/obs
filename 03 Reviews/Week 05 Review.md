@@ -1,38 +1,54 @@
 ---
 type: weekly-review
 week: 5
-days: "29-35"
-status: not-started
+sessions: "21-25"
+done: false
 tags: [pentesting/review]
 ---
 
-# Неделя 05 — дни 29–35
+# Неделя 05 — занятия 21–25
 
-## Дневные заметки
-- [[Day 29 - Web Recon]]
-- [[Day 30 - Content Discovery]]
-- [[Day 31 - Python for Security]]
-- [[Day 32 - Python HTTP Analyzer]]
-- [[Day 33 - Git Fundamentals]]
-- [[Day 34 - OWASP Juice Shop Recon]]
-- [[Day 35 - Recon Review]]
+> [!tip] 5 минут после пятого занятия недели. Ничего длинного не пиши.
 
-## Итоги
-- Завершено дней:
-- Потрачено часов:
-- Выполнено лабораторных:
-- Средняя уверенность (0–5):
+## Занятия недели
+- [[Day 21 - Web Fundamentals Review]]
+- [[Day 22 - Reconnaissance and Scope]]
+- [[Day 23 - Nmap Fundamentals]]
+- [[Day 24 - Nmap Enumeration]]
+- [[Day 25 - Wireshark Fundamentals]]
 
-## Что усвоил
--
+## Повтори слова недели · 5 мин
+Закрой правую колонку рукой и вспомни перевод.
 
-## Что было сложно
--
+| English | Русский |
+|---|---|
+| intercept | перехватить |
+| component | составная часть |
+| flow | поток, последовательность шагов |
+| check | проверить |
+| summary | краткий итог |
+| scope | границы теста (что разрешено) |
+| target | цель |
+| passive | пассивный |
+| active | активный |
+| attack surface | поверхность атаки |
+| scan | сканировать |
+| host | узел, компьютер в сети |
+| open port | открытый порт |
+| detect | обнаружить |
+| version | версия |
+| enumerate | перечислить, собрать сведения |
+| banner | приветствие службы (с версией) |
+| outdated | устаревший |
+| assume | предполагать |
+| result | результат |
+| traffic | трафик |
+| display filter | фильтр отображения |
+| stream | поток |
+| source | источник |
+| destination | получатель |
 
-## Что повторить
-- [ ] 
+## Итог
+- **Что повторить:** 
 
-## План на следующую неделю
-- [ ] 
-- [ ] 
-- [ ]
+Поставь галочку `done` в свойствах.

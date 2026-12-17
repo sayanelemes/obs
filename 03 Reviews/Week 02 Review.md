@@ -1,38 +1,54 @@
 ---
 type: weekly-review
 week: 2
-days: "08-14"
-status: not-started
+sessions: "06-10"
+done: false
 tags: [pentesting/review]
 ---
 
-# Неделя 02 — дни 08–14
+# Неделя 02 — занятия 06–10
 
-## Дневные заметки
+> [!tip] 5 минут после пятого занятия недели. Ничего длинного не пиши.
+
+## Занятия недели
+- [[Day 06 - TCP UDP and TLS]]
+- [[Day 07 - Networking Review]]
 - [[Day 08 - Linux Filesystem]]
 - [[Day 09 - Linux Commands]]
 - [[Day 10 - Search and Text Processing]]
-- [[Day 11 - Linux Permissions]]
-- [[Day 12 - Processes and Services]]
-- [[Day 13 - Linux Networking]]
-- [[Day 14 - Linux Practice]]
 
-## Итоги
-- Завершено дней:
-- Потрачено часов:
-- Выполнено лабораторных:
-- Средняя уверенность (0–5):
+## Повтори слова недели · 5 мин
+Закрой правую колонку рукой и вспомни перевод.
 
-## Что усвоил
--
+| English | Русский |
+|---|---|
+| handshake | рукопожатие |
+| connection | соединение |
+| certificate | сертификат |
+| encrypt | шифровать |
+| reliable | надёжный |
+| review | повторение, обзор |
+| gap | пробел (в знаниях) |
+| explain | объяснять |
+| capture | запись трафика |
+| filter | фильтр |
+| directory | каталог, папка |
+| file system | файловая система |
+| path | путь |
+| root | корень, суперпользователь |
+| config file | файл настроек |
+| command | команда |
+| argument | аргумент |
+| create | создать |
+| copy | копировать |
+| remove | удалить |
+| search | искать, поиск |
+| match | совпадение |
+| pipe | передать вывод другой команде |
+| output | вывод |
+| sort | сортировать |
 
-## Что было сложно
--
+## Итог
+- **Что повторить:** 
 
-## Что повторить
-- [ ] 
-
-## План на следующую неделю
-- [ ] 
-- [ ] 
-- [ ]
+Поставь галочку `done` в свойствах.

@@ -3,66 +3,55 @@ type: daily
 day: 20
 title: "Authentication Fundamentals"
 phase: "01 Foundation"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 4
 priority: core-20
-tags: [pentesting/daily, pentesting]
+minutes: 40
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 20 — Authentication Fundamentals
+# Занятие 20 — Authentication Fundamentals
 
 > [!abstract] Тема
-> **Authentication, authorization, JWT и OAuth**
+> **Authentication, authorization, JWT и OAuth** · ~40 мин · ⭐ Core
 
-## Цель дня
-Разница authentication/authorization; сессии, токены, JWT и OAuth 2.0.
+## 1. Английский · 5 мин
+- **authentication** — проверка личности (кто ты)
+- **authorization** — проверка прав (что можно)
+- **token** — токен
+- **sign in** — войти
+- **verify** — проверить, подтвердить
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *Authentication checks who you are, authorization checks what you can do.*
 
-## Практическое задание
+## 2. Источник · 10 мин
+⭐ [jwt.io](https://jwt.io/introduction)
+
+## 3. Практика · 25 мин
 Нарисуй процесс входа в приложение и выдачи токена; декодируй тестовый JWT без секретов.
 
-> **Приоритет Core (20%):** Ключевой навык программы. Отведи 20–30% времени на главный источник (`⭐ [80/20 Core]`) и 70–80% времени на выполнение этого практического задания руками.
+**Готово, когда:** Схема аутентификации.
 
-## Ожидаемый результат
-Схема аутентификации.
+*Главный день: доведи практику до результата, даже если источник читал бегло.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [jwt.io](https://jwt.io/introduction)
-- [oauth.net](https://oauth.net/2/)
-- [cheatsheetseries.owasp.org](https://cheatsheetseries.owasp.org/)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Разница authentication/authorization; сессии, токены, JWT и OAuth 2.0.
+>
+> - [oauth.net](https://oauth.net/2/)
+> - [cheatsheetseries.owasp.org](https://cheatsheetseries.owasp.org/)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 19 - REST API Fundamentals|Занятие 19]] · [[Week 04 Review|Неделя 04]] · [[Day 21 - Web Fundamentals Review|Занятие 21]] →

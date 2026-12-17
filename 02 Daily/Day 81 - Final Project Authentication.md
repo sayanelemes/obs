@@ -3,65 +3,54 @@ type: daily
 day: 81
 title: "Final Project Authentication"
 phase: "05 Final Project"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 17
 priority: support-80
-tags: [pentesting/daily, pentesting]
+minutes: 30
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 81 — Final Project Authentication
+# Занятие 81 — Final Project Authentication
 
 > [!abstract] Тема
-> **Проверка входа и сессий**
+> **Проверка входа и сессий** · ~30 мин · Support
 
-## Цель дня
-Проверки login, logout, session expiry и безопасного управления сессиями.
+## 1. Английский · 5 мин
+- **session expiry** — истечение сессии
+- **test account** — тестовый аккаунт
+- **scenario** — сценарий
+- **behavior** — поведение
+- **expected** — ожидаемый
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *The expected behavior is that logout ends the session.*
 
-## Практическое задание
+## 2. Источник · 8–10 мин
+⭐ [portswigger.net](https://portswigger.net/web-security/authentication)
+
+## 3. Практика · 15 мин
 Проверь учебные сценарии с тестовыми аккаунтами.
 
-> **Приоритет Support (80%):** Вспомогательная / закрепляющая тема. Изучи главный источник (`⭐ [80/20 Core]`), выполни базовую практику и переходи дальше, если тема ясна.
+**Готово, когда:** Результаты проверки authentication.
 
-## Ожидаемый результат
-Результаты проверки authentication.
+*Обычный день: базовой практики достаточно. Если тема уже понятна, можно закончить раньше.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [portswigger.net](https://portswigger.net/web-security/authentication)
-- [cheatsheetseries.owasp.org](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Проверки login, logout, session expiry и безопасного управления сессиями.
+>
+> - [cheatsheetseries.owasp.org](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 80 - Final Project Recon|Занятие 80]] · [[Week 17 Review|Неделя 17]] · [[Day 82 - Final Project Access Control|Занятие 82]] →

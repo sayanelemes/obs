@@ -3,65 +3,54 @@ type: daily
 day: 46
 title: "Session Management"
 phase: "03 Web Pentesting"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 10
 priority: support-80
-tags: [pentesting/daily, pentesting]
+minutes: 30
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 46 — Session Management
+# Занятие 46 — Session Management
 
 > [!abstract] Тема
-> **Управление сессиями**
+> **Управление сессиями** · ~30 мин · Support
 
-## Цель дня
-Ротация идентификатора, истечение срока, logout, cookie flags.
+## 1. Английский · 5 мин
+- **rotate** — заменить на новый
+- **logout** — выход
+- **timeout** — автоматическое завершение
+- **hijack** — перехватить (сессию)
+- **lifecycle** — жизненный цикл
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *The app should create a new session ID after login.*
 
-## Практическое задание
+## 2. Источник · 8–10 мин
+⭐ [cheatsheetseries.owasp.org](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)
+
+## 3. Практика · 15 мин
 Проверь жизненный цикл тестовой сессии в своём приложении.
 
-> **Приоритет Support (80%):** Вспомогательная / закрепляющая тема. Изучи главный источник (`⭐ [80/20 Core]`), выполни базовую практику и переходи дальше, если тема ясна.
+**Готово, когда:** Схема жизненного цикла сессии.
 
-## Ожидаемый результат
-Схема жизненного цикла сессии.
+*Обычный день: базовой практики достаточно. Если тема уже понятна, можно закончить раньше.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [cheatsheetseries.owasp.org](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)
-- [portswigger.net](https://portswigger.net/web-security/authentication)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Ротация идентификатора, истечение срока, logout, cookie flags.
+>
+> - [portswigger.net](https://portswigger.net/web-security/authentication)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 45 - Password Reset and MFA|Занятие 45]] · [[Week 10 Review|Неделя 10]] · [[Day 47 - Access Control Basics|Занятие 47]] →

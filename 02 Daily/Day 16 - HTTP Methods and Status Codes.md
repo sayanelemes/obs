@@ -3,65 +3,54 @@ type: daily
 day: 16
 title: "HTTP Methods and Status Codes"
 phase: "01 Foundation"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 4
 priority: core-20
-tags: [pentesting/daily, pentesting]
+minutes: 40
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 16 — HTTP Methods and Status Codes
+# Занятие 16 — HTTP Methods and Status Codes
 
 > [!abstract] Тема
-> **HTTP методы и статусы**
+> **HTTP методы и статусы** · ~40 мин · ⭐ Core
 
-## Цель дня
-GET, POST, PUT, PATCH, DELETE; коды 2xx, 3xx, 4xx, 5xx.
+## 1. Английский · 5 мин
+- **method** — метод
+- **status code** — код ответа
+- **redirect** — перенаправление
+- **not found** — не найдено
+- **server error** — ошибка сервера
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *A 404 status code means the page was not found.*
 
-## Практическое задание
+## 2. Источник · 10 мин
+⭐ [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTTP)
+
+## 3. Практика · 25 мин
 Посмотри запросы к локальному приложению; объясни выбранные методы и ответы.
 
-> **Приоритет Core (20%):** Ключевой навык программы. Отведи 20–30% времени на главный источник (`⭐ [80/20 Core]`) и 70–80% времени на выполнение этого практического задания руками.
+**Готово, когда:** Таблица методов и статус-кодов.
 
-## Ожидаемый результат
-Таблица методов и статус-кодов.
+*Главный день: доведи практику до результата, даже если источник читал бегло.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTTP)
-- [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> GET, POST, PUT, PATCH, DELETE; коды 2xx, 3xx, 4xx, 5xx.
+>
+> - [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 15 - How the Web Works|Занятие 15]] · [[Week 04 Review|Неделя 04]] · [[Day 17 - HTTP Headers|Занятие 17]] →

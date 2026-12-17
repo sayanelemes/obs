@@ -3,65 +3,54 @@ type: daily
 day: 27
 title: "Burp Suite Basics"
 phase: "02 Recon and Tools"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 6
 priority: core-20
-tags: [pentesting/daily, pentesting]
+minutes: 40
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 27 — Burp Suite Basics
+# Занятие 27 — Burp Suite Basics
 
 > [!abstract] Тема
-> **Proxy и HTTP History**
+> **Proxy и HTTP History** · ~40 мин · ⭐ Core
 
-## Цель дня
-Proxy, HTTP history, Repeater, Inspector и сертификат Burp.
+## 1. Английский · 5 мин
+- **proxy** — прокси, посредник
+- **history** — история
+- **forward** — пропустить дальше
+- **drop** — отбросить
+- **browser** — браузер
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *Burp works as a proxy between my browser and the server.*
 
-## Практическое задание
+## 2. Источник · 10 мин
+⭐ [portswigger.net](https://portswigger.net/burp/documentation)
+
+## 3. Практика · 25 мин
 Настрой Burp для браузера и локальной лаборатории; перехвати запрос своего приложения.
 
-> **Приоритет Core (20%):** Ключевой навык программы. Отведи 20–30% времени на главный источник (`⭐ [80/20 Core]`) и 70–80% времени на выполнение этого практического задания руками.
+**Готово, когда:** Заметка о перехваченном запросе.
 
-## Ожидаемый результат
-Заметка о перехваченном запросе.
+*Главный день: доведи практику до результата, даже если источник читал бегло.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [portswigger.net](https://portswigger.net/burp/documentation)
-- [portswigger.net](https://portswigger.net/burp/communitydownload)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Proxy, HTTP history, Repeater, Inspector и сертификат Burp.
+>
+> - [portswigger.net](https://portswigger.net/burp/communitydownload)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 26 - tcpdump|Занятие 26]] · [[Week 06 Review|Неделя 06]] · [[Day 28 - Burp Repeater Practice|Занятие 28]] →

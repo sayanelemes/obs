@@ -1,68 +1,57 @@
 ---
 type: daily
-day: 02
+day: 2
 title: "OSI and TCP-IP"
 phase: "01 Foundation"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 1
 priority: support-80
-tags: [pentesting/daily, pentesting]
+minutes: 30
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 02 — OSI and TCP-IP
+# Занятие 02 — OSI and TCP-IP
 
 > [!abstract] Тема
-> **Модели OSI и TCP/IP**
+> **Модели OSI и TCP/IP** · ~30 мин · Support
 
-## Цель дня
-Слои OSI, модель TCP/IP, инкапсуляция и примеры протоколов.
+## 1. Английский · 5 мин
+- **layer** — уровень, слой
+- **model** — модель
+- **encapsulation** — инкапсуляция, «упаковка» данных
+- **packet** — пакет
+- **frame** — кадр
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *Each layer adds its own header to the data before sending it.*
 
-## Практическое задание
+## 2. Источник · 8–10 мин
+⭐ [www.cloudflare.com](https://www.cloudflare.com/learning/ddos/glossary/open-systems-interconnection-model-osi/)
+
+## 3. Практика · 15 мин
 Сопоставь уровни OSI и TCP/IP; нарисуй путь HTTP-запроса.
 
-> **Приоритет Support (80%):** Вспомогательная / закрепляющая тема. Изучи главный источник (`⭐ [80/20 Core]`), выполни базовую практику и переходи дальше, если тема ясна.
+**Готово, когда:** Таблица уровней и примеров.
 
-## Ожидаемый результат
-Таблица уровней и примеров.
+*Обычный день: базовой практики достаточно. Если тема уже понятна, можно закончить раньше.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [www.cloudflare.com](https://www.cloudflare.com/learning/ddos/glossary/open-systems-interconnection-model-osi/)
-- [www.practicalnetworking.net](https://www.practicalnetworking.net/)
-- [Professor Messer's N10-009 Playlist (Оригинал)](https://www.youtube.com/watch?v=k7IOn3TiUc8&list=PLG49S3nxzAnl_tQe3kvnmeMid0mjF8Le8)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Слои OSI, модель TCP/IP, инкапсуляция и примеры протоколов.
+>
+> - [www.practicalnetworking.net](https://www.practicalnetworking.net/)
+> - [Professor Messer's N10-009 Playlist (Оригинал)](https://www.youtube.com/watch?v=k7IOn3TiUc8&list=PLG49S3nxzAnl_tQe3kvnmeMid0mjF8Le8)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 01 - Networking Basics|Занятие 01]] · [[Week 01 Review|Неделя 01]] · [[Day 03 - IP and Routing|Занятие 03]] →

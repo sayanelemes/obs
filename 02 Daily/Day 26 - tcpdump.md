@@ -3,68 +3,57 @@ type: daily
 day: 26
 title: "tcpdump"
 phase: "02 Recon and Tools"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 6
 priority: support-80
-tags: [pentesting/daily, pentesting]
+minutes: 30
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 26 — tcpdump
+# Занятие 26 — tcpdump
 
 > [!abstract] Тема
-> **Захват пакетов через tcpdump**
+> **Захват пакетов через tcpdump** · ~30 мин · Support
 
-## Цель дня
-Интерфейсы, фильтры, PCAP и чтение man page.
+## 1. Английский · 5 мин
+- **sniff** — прослушивать трафик
+- **dump** — сохранить, выгрузить
+- **save** — сохранить
+- **manual page** — справка (man)
+- **option** — параметр, ключ
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *I saved a short capture to a file and opened it in Wireshark.*
 
-## Практическое задание
+## 2. Источник · 8–10 мин
+⭐ [www.tcpdump.org](https://www.tcpdump.org/)
+
+## 3. Практика · 15 мин
 Сделай короткий захват к локальному сервису; не сохраняй приватный трафик.
 
-> **Приоритет Support (80%):** Вспомогательная / закрепляющая тема. Изучи главный источник (`⭐ [80/20 Core]`), выполни базовую практику и переходи дальше, если тема ясна.
+**Готово, когда:** Команды и описание PCAP.
 
-## Ожидаемый результат
-Команды и описание PCAP.
+*Обычный день: базовой практики достаточно. Если тема уже понятна, можно закончить раньше.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [www.tcpdump.org](https://www.tcpdump.org/)
-- [www.tcpdump.org](https://www.tcpdump.org/manpages/tcpdump.1.html)
-- [TCPdump Tutorial by Daniel Miessler (Оригинал)](https://danielmiessler.com/study/tcpdump/)
-- [Suricata IDS/IPS System Tutorial on YouTube (Оригинал)](https://youtube.com/watch?v=DZl7mW8OvZg)
-- [Suricata Quickstart Guide (Оригинал)](https://docs.suricata.io/en/latest/quickstart.html)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Интерфейсы, фильтры, PCAP и чтение man page.
+>
+> - [www.tcpdump.org](https://www.tcpdump.org/manpages/tcpdump.1.html)
+> - [TCPdump Tutorial by Daniel Miessler (Оригинал)](https://danielmiessler.com/study/tcpdump/)
+> - [Suricata IDS/IPS System Tutorial on YouTube (Оригинал)](https://youtube.com/watch?v=DZl7mW8OvZg)
+> - [Suricata Quickstart Guide (Оригинал)](https://docs.suricata.io/en/latest/quickstart.html)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 25 - Wireshark Fundamentals|Занятие 25]] · [[Week 06 Review|Неделя 06]] · [[Day 27 - Burp Suite Basics|Занятие 27]] →

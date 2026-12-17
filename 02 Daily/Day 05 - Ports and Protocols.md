@@ -1,68 +1,57 @@
 ---
 type: daily
-day: 05
+day: 5
 title: "Ports and Protocols"
 phase: "01 Foundation"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 1
 priority: core-20
-tags: [pentesting/daily, pentesting]
+minutes: 40
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 05 — Ports and Protocols
+# Занятие 05 — Ports and Protocols
 
 > [!abstract] Тема
-> **Порты и сетевые сервисы**
+> **Порты и сетевые сервисы** · ~40 мин · ⭐ Core
 
-## Цель дня
-TCP/UDP-порты, well-known ports, связь порта и службы.
+## 1. Английский · 5 мин
+- **port** — порт
+- **service** — служба, сервис
+- **listen** — слушать (ждать подключений)
+- **well-known** — общеизвестный
+- **protocol** — протокол
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *The web server listens on port 443.*
 
-## Практическое задание
+## 2. Источник · 10 мин
+⭐ [www.cloudflare.com](https://www.cloudflare.com/learning/network-layer/what-is-a-computer-port/)
+
+## 3. Практика · 25 мин
 Посмотри локальные listening ports через ss; сопоставь несколько портов с протоколами.
 
-> **Приоритет Core (20%):** Ключевой навык программы. Отведи 20–30% времени на главный источник (`⭐ [80/20 Core]`) и 70–80% времени на выполнение этого практического задания руками.
+**Готово, когда:** Таблица портов и назначений.
 
-## Ожидаемый результат
-Таблица портов и назначений.
+*Главный день: доведи практику до результата, даже если источник читал бегло.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [www.cloudflare.com](https://www.cloudflare.com/learning/network-layer/what-is-a-computer-port/)
-- [nmap.org](https://nmap.org/book/)
-- [Professor Messer's N10-009 Playlist (Оригинал)](https://www.youtube.com/watch?v=k7IOn3TiUc8&list=PLG49S3nxzAnl_tQe3kvnmeMid0mjF8Le8)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> TCP/UDP-порты, well-known ports, связь порта и службы.
+>
+> - [nmap.org](https://nmap.org/book/)
+> - [Professor Messer's N10-009 Playlist (Оригинал)](https://www.youtube.com/watch?v=k7IOn3TiUc8&list=PLG49S3nxzAnl_tQe3kvnmeMid0mjF8Le8)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 04 - DNS|Занятие 04]] · [[Week 01 Review|Неделя 01]] · [[Day 06 - TCP UDP and TLS|Занятие 06]] →

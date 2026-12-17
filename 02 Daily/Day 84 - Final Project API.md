@@ -3,65 +3,54 @@ type: daily
 day: 84
 title: "Final Project API"
 phase: "05 Final Project"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 17
 priority: support-80
-tags: [pentesting/daily, pentesting]
+minutes: 30
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 84 — Final Project API
+# Занятие 84 — Final Project API
 
 > [!abstract] Тема
-> **Проверка API**
+> **Проверка API** · ~30 мин · Support
 
-## Цель дня
-API inventory, authentication, authorization, validation и ошибки.
+## 1. Английский · 5 мин
+- **endpoint list** — список адресов API
+- **authorized** — авторизованный
+- **unauthorized** — без нужных прав
+- **error** — ошибка
+- **response code** — код ответа
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *This endpoint returns data even for unauthorized users.*
 
-## Практическое задание
+## 2. Источник · 8–10 мин
+⭐ [portswigger.net](https://portswigger.net/web-security/api-testing)
+
+## 3. Практика · 15 мин
 Составь список API endpoints и проверь права доступа в тестовой лаборатории.
 
-> **Приоритет Support (80%):** Вспомогательная / закрепляющая тема. Изучи главный источник (`⭐ [80/20 Core]`), выполни базовую практику и переходи дальше, если тема ясна.
+**Готово, когда:** API test matrix.
 
-## Ожидаемый результат
-API test matrix.
+*Обычный день: базовой практики достаточно. Если тема уже понятна, можно закончить раньше.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [portswigger.net](https://portswigger.net/web-security/api-testing)
-- [owasp.org](https://owasp.org/API-Security/)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> API inventory, authentication, authorization, validation и ошибки.
+>
+> - [owasp.org](https://owasp.org/API-Security/)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 83 - Final Project Input Handling|Занятие 83]] · [[Week 17 Review|Неделя 17]] · [[Day 85 - Final Project Findings|Занятие 85]] →

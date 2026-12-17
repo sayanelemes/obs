@@ -1,38 +1,54 @@
 ---
 type: weekly-review
 week: 10
-days: "64-70"
-status: not-started
+sessions: "46-50"
+done: false
 tags: [pentesting/review]
 ---
 
-# Неделя 10 — дни 64–70
+# Неделя 10 — занятия 46–50
 
-## Дневные заметки
-- [[Day 64 - Linux Enumeration]]
-- [[Day 65 - Linux Permissions Review]]
-- [[Day 66 - Linux Services and Scheduled Tasks]]
-- [[Day 67 - Linux Privilege Escalation Concepts]]
-- [[Day 68 - Linux PrivEsc Lab]]
-- [[Day 69 - Linux PrivEsc Prevention]]
-- [[Day 70 - Windows Fundamentals]]
+> [!tip] 5 минут после пятого занятия недели. Ничего длинного не пиши.
 
-## Итоги
-- Завершено дней:
-- Потрачено часов:
-- Выполнено лабораторных:
-- Средняя уверенность (0–5):
+## Занятия недели
+- [[Day 46 - Session Management]]
+- [[Day 47 - Access Control Basics]]
+- [[Day 48 - IDOR and BOLA]]
+- [[Day 49 - Access Control Prevention]]
+- [[Day 50 - SSRF Fundamentals]]
 
-## Что усвоил
--
+## Повтори слова недели · 5 мин
+Закрой правую колонку рукой и вспомни перевод.
 
-## Что было сложно
--
+| English | Русский |
+|---|---|
+| rotate | заменить на новый |
+| logout | выход |
+| timeout | автоматическое завершение |
+| hijack | перехватить (сессию) |
+| lifecycle | жизненный цикл |
+| role | роль |
+| access | доступ |
+| deny by default | по умолчанию запрещено |
+| admin | администратор |
+| matrix | таблица (матрица) |
+| object | объект |
+| identifier | идентификатор |
+| ownership | владение |
+| horizontal | горизонтальный (к чужим данным) |
+| vertical | вертикальный (к чужой роли) |
+| server-side | на стороне сервера |
+| check | проверка |
+| every request | каждый запрос |
+| enforce | обеспечить соблюдение |
+| trust | доверять |
+| forgery | подделка |
+| internal | внутренний |
+| fetch | получить, загрузить |
+| metadata | метаданные |
+| on behalf of | от имени |
 
-## Что повторить
-- [ ] 
+## Итог
+- **Что повторить:** 
 
-## План на следующую неделю
-- [ ] 
-- [ ] 
-- [ ]
+Поставь галочку `done` в свойствах.

@@ -3,71 +3,60 @@ type: daily
 day: 78
 title: "Final Project Setup"
 phase: "05 Final Project"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 16
 priority: core-20
-tags: [pentesting/daily, pentesting]
+minutes: 40
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 78 — Final Project Setup
+# Занятие 78 — Final Project Setup
 
 > [!abstract] Тема
-> **Подготовка финальной лаборатории**
+> **Подготовка финальной лаборатории** · ~40 мин · ⭐ Core
 
-## Цель дня
-Изолированная лаборатория, scope, тестовые пользователи и снимок состояния.
+## 1. Английский · 5 мин
+- **isolated** — изолированный
+- **snapshot** — снимок состояния
+- **test user** — тестовый пользователь
+- **setup** — настройка
+- **reset** — сбросить
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *I took a snapshot so I can reset the lab later.*
 
-## Практическое задание
+## 2. Источник · 10 мин
+⭐ [github.com](https://github.com/juice-shop/juice-shop)
+
+## 3. Практика · 25 мин
 Разверни OWASP Juice Shop локально; не выставляй уязвимый сервис в интернет.
 
-> **Приоритет Core (20%):** Ключевой навык программы. Отведи 20–30% времени на главный источник (`⭐ [80/20 Core]`) и 70–80% времени на выполнение этого практического задания руками.
+**Готово, когда:** Схема лаборатории и scope.
 
-## Ожидаемый результат
-Схема лаборатории и scope.
+*Главный день: доведи практику до результата, даже если источник читал бегло.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [github.com](https://github.com/juice-shop/juice-shop)
-- [docs.docker.com](https://docs.docker.com/)
-- [TryHackMe (Оригинал)](https://tryhackme.com)
-- [Hack The Box (Оригинал)](https://hackthebox.com)
-- [VulnHub (Оригинал)](https://vulnhub.com)
-- [CyberTalents (Оригинал)](https://cybertalents.com)
-- [Oracle VirtualBox (Оригинал)](https://www.virtualbox.org/)
-- [VMware Workstation Player (Оригинал)](https://www.vmware.com/products/workstation-player.html)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Изолированная лаборатория, scope, тестовые пользователи и снимок состояния.
+>
+> - [docs.docker.com](https://docs.docker.com/)
+> - [TryHackMe (Оригинал)](https://tryhackme.com)
+> - [Hack The Box (Оригинал)](https://hackthebox.com)
+> - [VulnHub (Оригинал)](https://vulnhub.com)
+> - [CyberTalents (Оригинал)](https://cybertalents.com)
+> - [Oracle VirtualBox (Оригинал)](https://www.virtualbox.org/)
+> - [VMware Workstation Player (Оригинал)](https://www.vmware.com/products/workstation-player.html)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 77 - Infrastructure Review|Занятие 77]] · [[Week 16 Review|Неделя 16]] · [[Day 79 - Final Project Methodology|Занятие 79]] →

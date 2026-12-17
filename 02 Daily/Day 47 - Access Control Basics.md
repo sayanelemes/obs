@@ -3,65 +3,54 @@ type: daily
 day: 47
 title: "Access Control Basics"
 phase: "03 Web Pentesting"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 10
 priority: support-80
-tags: [pentesting/daily, pentesting]
+minutes: 30
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 47 — Access Control Basics
+# Занятие 47 — Access Control Basics
 
 > [!abstract] Тема
-> **Роли и правила доступа**
+> **Роли и правила доступа** · ~30 мин · Support
 
-## Цель дня
-RBAC, authentication vs authorization, deny by default.
+## 1. Английский · 5 мин
+- **role** — роль
+- **access** — доступ
+- **deny by default** — по умолчанию запрещено
+- **admin** — администратор
+- **matrix** — таблица (матрица)
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *In my matrix, a normal user cannot open the admin page.*
 
-## Практическое задание
+## 2. Источник · 8–10 мин
+⭐ [portswigger.net](https://portswigger.net/web-security/access-control)
+
+## 3. Практика · 15 мин
 Составь матрицу ролей для учебного приложения.
 
-> **Приоритет Support (80%):** Вспомогательная / закрепляющая тема. Изучи главный источник (`⭐ [80/20 Core]`), выполни базовую практику и переходи дальше, если тема ясна.
+**Готово, когда:** Матрица ролей и разрешений.
 
-## Ожидаемый результат
-Матрица ролей и разрешений.
+*Обычный день: базовой практики достаточно. Если тема уже понятна, можно закончить раньше.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [portswigger.net](https://portswigger.net/web-security/access-control)
-- [cheatsheetseries.owasp.org](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> RBAC, authentication vs authorization, deny by default.
+>
+> - [cheatsheetseries.owasp.org](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 46 - Session Management|Занятие 46]] · [[Week 10 Review|Неделя 10]] · [[Day 48 - IDOR and BOLA|Занятие 48]] →

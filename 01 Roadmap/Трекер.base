@@ -1,0 +1,42 @@
+filters:
+  and:
+    - file.inFolder("02 Daily")
+views:
+  - type: table
+    name: Следующее
+    filters:
+      and:
+        - done != true
+    order:
+      - file.name
+      - minutes
+      - priority
+    sort:
+      - property: day
+        direction: ASC
+    limit: 3
+  - type: table
+    name: Все занятия
+    order:
+      - file.name
+      - week
+      - minutes
+      - priority
+      - done
+      - english
+    sort:
+      - property: day
+        direction: ASC
+  - type: table
+    name: Сделано
+    filters:
+      and:
+        - done == true
+    order:
+      - file.name
+      - week
+      - english
+      - date
+    sort:
+      - property: day
+        direction: ASC

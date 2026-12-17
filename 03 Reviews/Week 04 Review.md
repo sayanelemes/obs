@@ -1,38 +1,54 @@
 ---
 type: weekly-review
 week: 4
-days: "22-28"
-status: not-started
+sessions: "16-20"
+done: false
 tags: [pentesting/review]
 ---
 
-# Неделя 04 — дни 22–28
+# Неделя 04 — занятия 16–20
 
-## Дневные заметки
-- [[Day 22 - Reconnaissance and Scope]]
-- [[Day 23 - Nmap Fundamentals]]
-- [[Day 24 - Nmap Enumeration]]
-- [[Day 25 - Wireshark Fundamentals]]
-- [[Day 26 - tcpdump]]
-- [[Day 27 - Burp Suite Basics]]
-- [[Day 28 - Burp Repeater Practice]]
+> [!tip] 5 минут после пятого занятия недели. Ничего длинного не пиши.
 
-## Итоги
-- Завершено дней:
-- Потрачено часов:
-- Выполнено лабораторных:
-- Средняя уверенность (0–5):
+## Занятия недели
+- [[Day 16 - HTTP Methods and Status Codes]]
+- [[Day 17 - HTTP Headers]]
+- [[Day 18 - Cookies and Sessions]]
+- [[Day 19 - REST API Fundamentals]]
+- [[Day 20 - Authentication Fundamentals]]
 
-## Что усвоил
--
+## Повтори слова недели · 5 мин
+Закрой правую колонку рукой и вспомни перевод.
 
-## Что было сложно
--
+| English | Русский |
+|---|---|
+| method | метод |
+| status code | код ответа |
+| redirect | перенаправление |
+| not found | не найдено |
+| server error | ошибка сервера |
+| header | заголовок |
+| value | значение |
+| content type | тип содержимого |
+| origin | источник запроса |
+| user agent | данные о браузере |
+| cookie | cookie, данные в браузере |
+| session | сессия |
+| expire | истечь (о сроке) |
+| secure | защищённый |
+| attribute | атрибут |
+| endpoint | адрес API |
+| resource | ресурс |
+| payload | данные в теле запроса |
+| stateless | без сохранения состояния |
+| field | поле |
+| authentication | проверка личности (кто ты) |
+| authorization | проверка прав (что можно) |
+| token | токен |
+| sign in | войти |
+| verify | проверить, подтвердить |
 
-## Что повторить
-- [ ] 
+## Итог
+- **Что повторить:** 
 
-## План на следующую неделю
-- [ ] 
-- [ ] 
-- [ ]
+Поставь галочку `done` в свойствах.

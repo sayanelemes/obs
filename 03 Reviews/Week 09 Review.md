@@ -1,38 +1,54 @@
 ---
 type: weekly-review
 week: 9
-days: "57-63"
-status: not-started
+sessions: "41-45"
+done: false
 tags: [pentesting/review]
 ---
 
-# Неделя 09 — дни 57–63
+# Неделя 09 — занятия 41–45
 
-## Дневные заметки
-- [[Day 57 - Path Canonicalization]]
-- [[Day 58 - Path Traversal Practice]]
-- [[Day 59 - API Security Fundamentals]]
-- [[Day 60 - JWT Security]]
-- [[Day 61 - API Testing]]
-- [[Day 62 - Web Security Practice I]]
-- [[Day 63 - Web Security Practice II]]
+> [!tip] 5 минут после пятого занятия недели. Ничего длинного не пиши.
 
-## Итоги
-- Завершено дней:
-- Потрачено часов:
-- Выполнено лабораторных:
-- Средняя уверенность (0–5):
+## Занятия недели
+- [[Day 41 - XSS Contexts]]
+- [[Day 42 - DOM XSS]]
+- [[Day 43 - XSS Prevention]]
+- [[Day 44 - Authentication Testing]]
+- [[Day 45 - Password Reset and MFA]]
 
-## Что усвоил
--
+## Повтори слова недели · 5 мин
+Закрой правую колонку рукой и вспомни перевод.
 
-## Что было сложно
--
+| English | Русский |
+|---|---|
+| context | контекст |
+| attribute | атрибут |
+| escape | экранировать |
+| encode | кодировать |
+| tag | тег |
+| source | источник |
+| sink | точка, где данные используются |
+| client-side | на стороне браузера |
+| dangerous | опасный |
+| handle | обработать |
+| policy | политика, правило |
+| allow | разрешить |
+| block | заблокировать |
+| cheat sheet | шпаргалка |
+| trusted | доверенный |
+| login | вход, форма входа |
+| credentials | учётные данные |
+| rate limiting | ограничение числа попыток |
+| lockout | блокировка аккаунта |
+| guess | угадать |
+| reset | сбросить |
+| one-time | одноразовый |
+| factor | фактор |
+| recovery | восстановление |
+| link | ссылка |
 
-## Что повторить
-- [ ] 
+## Итог
+- **Что повторить:** 
 
-## План на следующую неделю
-- [ ] 
-- [ ] 
-- [ ]
+Поставь галочку `done` в свойствах.

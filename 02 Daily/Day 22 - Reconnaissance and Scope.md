@@ -3,65 +3,54 @@ type: daily
 day: 22
 title: "Reconnaissance and Scope"
 phase: "02 Recon and Tools"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 5
 priority: support-80
-tags: [pentesting/daily, pentesting]
+minutes: 30
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 22 — Reconnaissance and Scope
+# Занятие 22 — Reconnaissance and Scope
 
 > [!abstract] Тема
-> **Recon, scope и attack surface**
+> **Recon, scope и attack surface** · ~30 мин · Support
 
-## Цель дня
-Passive/active recon, scope, правила тестирования и attack surface.
+## 1. Английский · 5 мин
+- **scope** — границы теста (что разрешено)
+- **target** — цель
+- **passive** — пассивный
+- **active** — активный
+- **attack surface** — поверхность атаки
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *Before any test, we agree on the scope with the client.*
 
-## Практическое задание
+## 2. Источник · 8–10 мин
+⭐ [owasp.org](https://owasp.org/www-project-web-security-testing-guide/)
+
+## 3. Практика · 15 мин
 Составь scope для собственной лаборатории; перечисли разрешённые IP/домены и исключения.
 
-> **Приоритет Support (80%):** Вспомогательная / закрепляющая тема. Изучи главный источник (`⭐ [80/20 Core]`), выполни базовую практику и переходи дальше, если тема ясна.
+**Готово, когда:** Документ scope.
 
-## Ожидаемый результат
-Документ scope.
+*Обычный день: базовой практики достаточно. Если тема уже понятна, можно закончить раньше.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [owasp.org](https://owasp.org/www-project-web-security-testing-guide/)
-- [attack.mitre.org](https://attack.mitre.org/)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Passive/active recon, scope, правила тестирования и attack surface.
+>
+> - [attack.mitre.org](https://attack.mitre.org/)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 21 - Web Fundamentals Review|Занятие 21]] · [[Week 05 Review|Неделя 05]] · [[Day 23 - Nmap Fundamentals|Занятие 23]] →

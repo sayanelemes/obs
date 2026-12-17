@@ -1,38 +1,54 @@
 ---
 type: weekly-review
 week: 6
-days: "36-42"
-status: not-started
+sessions: "26-30"
+done: false
 tags: [pentesting/review]
 ---
 
-# Неделя 06 — дни 36–42
+# Неделя 06 — занятия 26–30
 
-## Дневные заметки
-- [[Day 36 - SQL Injection Basics]]
-- [[Day 37 - SQLi Error and UNION Concepts]]
-- [[Day 38 - Blind SQL Injection]]
-- [[Day 39 - SQL Injection Prevention]]
-- [[Day 40 - XSS Fundamentals]]
-- [[Day 41 - XSS Contexts]]
-- [[Day 42 - DOM XSS]]
+> [!tip] 5 минут после пятого занятия недели. Ничего длинного не пиши.
 
-## Итоги
-- Завершено дней:
-- Потрачено часов:
-- Выполнено лабораторных:
-- Средняя уверенность (0–5):
+## Занятия недели
+- [[Day 26 - tcpdump]]
+- [[Day 27 - Burp Suite Basics]]
+- [[Day 28 - Burp Repeater Practice]]
+- [[Day 29 - Web Recon]]
+- [[Day 30 - Content Discovery]]
 
-## Что усвоил
--
+## Повтори слова недели · 5 мин
+Закрой правую колонку рукой и вспомни перевод.
 
-## Что было сложно
--
+| English | Русский |
+|---|---|
+| sniff | прослушивать трафик |
+| dump | сохранить, выгрузить |
+| save | сохранить |
+| manual page | справка (man) |
+| option | параметр, ключ |
+| proxy | прокси, посредник |
+| history | история |
+| forward | пропустить дальше |
+| drop | отбросить |
+| browser | браузер |
+| repeat | повторить |
+| modify | изменить |
+| send | отправить |
+| compare | сравнить |
+| difference | разница |
+| disclosure | раскрытие информации |
+| technology | технология |
+| sitemap | карта сайта |
+| hidden | скрытый |
+| public | публичный |
+| wordlist | словарь (список слов) |
+| fuzz | перебирать варианты |
+| false positive | ложное срабатывание |
+| discover | обнаружить |
+| brute force | перебор |
 
-## Что повторить
-- [ ] 
+## Итог
+- **Что повторить:** 
 
-## План на следующую неделю
-- [ ] 
-- [ ] 
-- [ ]
+Поставь галочку `done` в свойствах.

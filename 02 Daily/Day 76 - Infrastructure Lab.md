@@ -3,74 +3,63 @@ type: daily
 day: 76
 title: "Infrastructure Lab"
 phase: "04 Infrastructure"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 16
 priority: support-80
-tags: [pentesting/daily, pentesting]
+minutes: 30
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 76 — Infrastructure Lab
+# Занятие 76 — Infrastructure Lab
 
 > [!abstract] Тема
-> **Практика инфраструктуры**
+> **Практика инфраструктуры** · ~30 мин · Support
 
-## Цель дня
-Сбор информации, scope, учётные записи и права в учебной инфраструктуре.
+## 1. Английский · 5 мин
+- **environment** — среда
+- **machine** — машина
+- **step** — шаг
+- **record** — записать
+- **access** — доступ
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *I recorded every step in my lab notes.*
 
-## Практическое задание
+## 2. Источник · 8–10 мин
+⭐ [tryhackme.com](https://tryhackme.com/)
+
+## 3. Практика · 15 мин
 Выбери beginner lab TryHackMe или HTB Academy и документируй шаги.
 
-> **Приоритет Support (80%):** Вспомогательная / закрепляющая тема. Изучи главный источник (`⭐ [80/20 Core]`), выполни базовую практику и переходи дальше, если тема ясна.
+**Готово, когда:** Отчёт о лаборатории.
 
-## Ожидаемый результат
-Отчёт о лаборатории.
+*Обычный день: базовой практики достаточно. Если тема уже понятна, можно закончить раньше.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [tryhackme.com](https://tryhackme.com/)
-- [academy.hackthebox.com](https://academy.hackthebox.com/)
-- [Complete Guide to the ELK Stack on Logz.io (Оригинал)](https://logz.io/learn/complete-guide-elk-stack/)
-- [Elastic Stack Getting Started Docs (Оригинал)](https://www.elastic.co/docs/get-started)
-- [AWS Getting Started Resource Center (Оригинал)](https://aws.amazon.com/getting-started/)
-- [AWS Tutorials (Оригинал)](https://aws.amazon.com/tutorials/)
-- [Azure Fundamentals — Microsoft Learn (Оригинал)](https://learn.microsoft.com/training/azure/)
-- [GCP Getting Started Resource (Оригинал)](https://cloud.google.com/getting-started/)
-- [Google Cloud Platform Documentation (Оригинал)](https://cloud.google.com/docs/)
-- [Google Cloud Platform Blog (Оригинал)](https://cloud.google.com/blog/)
-- [Google Cloud Platform Community (Оригинал)](https://cloud.google.com/community/)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Сбор информации, scope, учётные записи и права в учебной инфраструктуре.
+>
+> - [academy.hackthebox.com](https://academy.hackthebox.com/)
+> - [Complete Guide to the ELK Stack on Logz.io (Оригинал)](https://logz.io/learn/complete-guide-elk-stack/)
+> - [Elastic Stack Getting Started Docs (Оригинал)](https://www.elastic.co/docs/get-started)
+> - [AWS Getting Started Resource Center (Оригинал)](https://aws.amazon.com/getting-started/)
+> - [AWS Tutorials (Оригинал)](https://aws.amazon.com/tutorials/)
+> - [Azure Fundamentals — Microsoft Learn (Оригинал)](https://learn.microsoft.com/training/azure/)
+> - [GCP Getting Started Resource (Оригинал)](https://cloud.google.com/getting-started/)
+> - [Google Cloud Platform Documentation (Оригинал)](https://cloud.google.com/docs/)
+> - [Google Cloud Platform Blog (Оригинал)](https://cloud.google.com/blog/)
+> - [Google Cloud Platform Community (Оригинал)](https://cloud.google.com/community/)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 75 - Active Directory Security|Занятие 75]] · [[Week 16 Review|Неделя 16]] · [[Day 77 - Infrastructure Review|Занятие 77]] →

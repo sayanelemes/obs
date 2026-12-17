@@ -3,67 +3,56 @@ type: daily
 day: 13
 title: "Linux Networking"
 phase: "01 Foundation"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 3
 priority: core-20
-tags: [pentesting/daily, pentesting]
+minutes: 40
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 13 — Linux Networking
+# Занятие 13 — Linux Networking
 
 > [!abstract] Тема
-> **Сеть в Linux**
+> **Сеть в Linux** · ~40 мин · ⭐ Core
 
-## Цель дня
-ip, ss, ping, traceroute, dig, curl, ssh.
+## 1. Английский · 5 мин
+- **ping** — проверить связь
+- **trace** — отследить путь
+- **socket** — сокет
+- **remote** — удалённый
+- **download** — скачать
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *I used ssh to connect to a remote machine.*
 
-## Практическое задание
+## 2. Источник · 10 мин
+⭐ [wiki.archlinux.org](https://wiki.archlinux.org/title/Network_configuration)
+
+## 3. Практика · 25 мин
 Посмотри интерфейсы, маршруты и listening sockets своей машины.
 
-> **Приоритет Core (20%):** Ключевой навык программы. Отведи 20–30% времени на главный источник (`⭐ [80/20 Core]`) и 70–80% времени на выполнение этого практического задания руками.
+**Готово, когда:** Заметка о назначении сетевых команд.
 
-## Ожидаемый результат
-Заметка о назначении сетевых команд.
+*Главный день: доведи практику до результата, даже если источник читал бегло.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [wiki.archlinux.org](https://wiki.archlinux.org/title/Network_configuration)
-- [man7.org](https://man7.org/linux/man-pages/)
-- [Linux Journey (Оригинал)](https://linuxjourney.com/)
-- [Cisco NetAcad — Linux Unhatched (Оригинал)](https://www.netacad.com/courses/linux-unhatched)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> ip, ss, ping, traceroute, dig, curl, ssh.
+>
+> - [man7.org](https://man7.org/linux/man-pages/)
+> - [Linux Journey (Оригинал)](https://linuxjourney.com/)
+> - [Cisco NetAcad — Linux Unhatched (Оригинал)](https://www.netacad.com/courses/linux-unhatched)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 12 - Processes and Services|Занятие 12]] · [[Week 03 Review|Неделя 03]] · [[Day 14 - Linux Practice|Занятие 14]] →

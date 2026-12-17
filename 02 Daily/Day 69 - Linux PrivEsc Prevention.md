@@ -3,65 +3,54 @@ type: daily
 day: 69
 title: "Linux PrivEsc Prevention"
 phase: "04 Infrastructure"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 14
 priority: support-80
-tags: [pentesting/daily, pentesting]
+minutes: 30
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 69 — Linux PrivEsc Prevention
+# Занятие 69 — Linux PrivEsc Prevention
 
 > [!abstract] Тема
-> **Linux hardening**
+> **Linux hardening** · ~30 мин · Support
 
-## Цель дня
-Least privilege, обновления, аудит sudo, контроль служб и журналирование.
+## 1. Английский · 5 мин
+- **hardening** — усиление защиты
+- **patch** — обновление, заплатка
+- **audit** — аудит, проверка
+- **disable** — отключить
+- **checklist** — чек-лист
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *Hardening means disabling everything you don't need.*
 
-## Практическое задание
+## 2. Источник · 8–10 мин
+⭐ [www.cisecurity.org](https://www.cisecurity.org/benchmarks)
+
+## 3. Практика · 15 мин
 Составь hardening checklist для своей VM.
 
-> **Приоритет Support (80%):** Вспомогательная / закрепляющая тема. Изучи главный источник (`⭐ [80/20 Core]`), выполни базовую практику и переходи дальше, если тема ясна.
+**Готово, когда:** Чек-лист Linux hardening.
 
-## Ожидаемый результат
-Чек-лист Linux hardening.
+*Обычный день: базовой практики достаточно. Если тема уже понятна, можно закончить раньше.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [www.cisecurity.org](https://www.cisecurity.org/benchmarks)
-- [wiki.archlinux.org](https://wiki.archlinux.org/)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Least privilege, обновления, аудит sudo, контроль служб и журналирование.
+>
+> - [wiki.archlinux.org](https://wiki.archlinux.org/)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 68 - Linux PrivEsc Lab|Занятие 68]] · [[Week 14 Review|Неделя 14]] · [[Day 70 - Windows Fundamentals|Занятие 70]] →

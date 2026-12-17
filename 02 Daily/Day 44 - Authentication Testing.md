@@ -3,65 +3,54 @@ type: daily
 day: 44
 title: "Authentication Testing"
 phase: "03 Web Pentesting"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 9
 priority: core-20
-tags: [pentesting/daily, pentesting]
+minutes: 40
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 44 — Authentication Testing
+# Занятие 44 — Authentication Testing
 
 > [!abstract] Тема
-> **Тестирование аутентификации**
+> **Тестирование аутентификации** · ~40 мин · ⭐ Core
 
-## Цель дня
-Типовые ошибки login, password reset, MFA и rate limiting.
+## 1. Английский · 5 мин
+- **login** — вход, форма входа
+- **credentials** — учётные данные
+- **rate limiting** — ограничение числа попыток
+- **lockout** — блокировка аккаунта
+- **guess** — угадать
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *Without rate limiting, an attacker can guess passwords.*
 
-## Практическое задание
+## 2. Источник · 10 мин
+⭐ [portswigger.net](https://portswigger.net/web-security/authentication)
+
+## 3. Практика · 25 мин
 Пройди лабораторию PortSwigger по authentication.
 
-> **Приоритет Core (20%):** Ключевой навык программы. Отведи 20–30% времени на главный источник (`⭐ [80/20 Core]`) и 70–80% времени на выполнение этого практического задания руками.
+**Готово, когда:** Чек-лист тестирования входа.
 
-## Ожидаемый результат
-Чек-лист тестирования входа.
+*Главный день: доведи практику до результата, даже если источник читал бегло.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [portswigger.net](https://portswigger.net/web-security/authentication)
-- [portswigger.net](https://portswigger.net/web-security/all-labs#authentication)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> Типовые ошибки login, password reset, MFA и rate limiting.
+>
+> - [portswigger.net](https://portswigger.net/web-security/all-labs#authentication)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 43 - XSS Prevention|Занятие 43]] · [[Week 09 Review|Неделя 09]] · [[Day 45 - Password Reset and MFA|Занятие 45]] →

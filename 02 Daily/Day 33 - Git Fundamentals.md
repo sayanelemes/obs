@@ -3,69 +3,58 @@ type: daily
 day: 33
 title: "Git Fundamentals"
 phase: "02 Recon and Tools"
-status: not-started
-date:
-duration_minutes:
-confidence: 0
+week: 7
 priority: support-80
-tags: [pentesting/daily, pentesting]
+minutes: 30
+done: false
+english: false
+date: 
+tags:
+  - pentesting/daily
+  - pentesting
 ---
 
-# День 33 — Git Fundamentals
+# Занятие 33 — Git Fundamentals
 
 > [!abstract] Тема
-> **Git и GitHub**
+> **Git и GitHub** · ~30 мин · Support
 
-## Цель дня
-init, add, commit, push, branch, README и .gitignore.
+## 1. Английский · 5 мин
+- **repository** — репозиторий
+- **commit** — коммит, зафиксировать изменения
+- **push** — отправить на сервер
+- **branch** — ветка
+- **ignore** — игнорировать
 
-## План
-- [ ] Изучить теорию
-- [ ] Сделать конспект своими словами
-- [ ] Выполнить практическое задание
-- [ ] Проверить, что могу объяснить тему без подсказок
-- [ ] Записать выводы и вопросы
-- [ ] Обновить статус и уверенность в свойствах заметки
+Прочитай вслух: *Never commit passwords or tokens to a public repository.*
 
-## Практическое задание
+## 2. Источник · 8–10 мин
+⭐ [git-scm.com](https://git-scm.com/book/en/v2)
+
+## 3. Практика · 15 мин
 Создай репозиторий для заметок и сделай осмысленные коммиты; не добавляй секреты.
 
-> **Приоритет Support (80%):** Вспомогательная / закрепляющая тема. Изучи главный источник (`⭐ [80/20 Core]`), выполни базовую практику и переходи дальше, если тема ясна.
+**Готово, когда:** Ссылка на репозиторий.
 
-## Ожидаемый результат
-Ссылка на репозиторий.
+*Обычный день: базовой практики достаточно. Если тема уже понятна, можно закончить раньше.*
 
-## Материалы
-- ⭐ **[80/20 Core]** [git-scm.com](https://git-scm.com/book/en/v2)
-- [skills.github.com](https://skills.github.com/)
-- [learngitbranching.js.org](https://learngitbranching.js.org/)
-- [Codecademy — Git for Beginners (Оригинал)](https://codecademy.com/learn/learn-git)
-- [Git Immersion (Оригинал)](http://gitimmersion.com)
-- [Try Git (Оригинал — требует проверки)](https://try.github.io)
+## 4. Заметка · 2 мин
+- **Понял:** 
+- **Сложно:** 
+- **Команда / слово:** 
 
-## Мои заметки
-### Что понял
--
+Поставь галочку `done` в свойствах заметки, и занятие засчитано.
 
-### Что было сложно
--
+## 5. Английский отдельно · 20–30 мин
+С 22 декабря. Урок дня из канала «английский» и задание по дню недели из [[English Plan]]. Можно сделать в другое время дня. Когда сделал, поставь галочку `english` в свойствах.
 
-### Команды / понятия
--
+> [!note]- Цель и дополнительные материалы (по желанию)
+> init, add, commit, push, branch, README и .gitignore.
+>
+> - [skills.github.com](https://skills.github.com/)
+> - [learngitbranching.js.org](https://learngitbranching.js.org/)
+> - [Codecademy — Git for Beginners (Оригинал)](https://codecademy.com/learn/learn-git)
+> - [Git Immersion (Оригинал)](http://gitimmersion.com)
+> - [Try Git (Оригинал — требует проверки)](https://try.github.io)
 
-### Ошибки и как исправил
--
-
-## Самооценка
-- Понимаю тему: [ ] Да [ ] Частично [ ] Нет
-- Могу повторить практику самостоятельно: [ ] Да [ ] Частично [ ] Нет
-
-**Уверенность (0–5):** 
-
-## Следующий шаг
-- [ ] Готов перейти дальше
-- [ ] Нужно повторить тему
-
-Связанные заметки:
-- [[90-Day Roadmap]]
-- [[Progress Tracker]]
+← [[Day 32 - Python HTTP Analyzer|Занятие 32]] · [[Week 07 Review|Неделя 07]] · [[Day 34 - OWASP Juice Shop Recon|Занятие 34]] →

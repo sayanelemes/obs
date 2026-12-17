@@ -1,38 +1,54 @@
 ---
 type: weekly-review
 week: 11
-days: "71-77"
-status: not-started
+sessions: "51-55"
+done: false
 tags: [pentesting/review]
 ---
 
-# Неделя 11 — дни 71–77
+# Неделя 11 — занятия 51–55
 
-## Дневные заметки
-- [[Day 71 - Windows Command Line]]
-- [[Day 72 - Windows Authentication]]
-- [[Day 73 - Active Directory Basics]]
-- [[Day 74 - Active Directory Objects]]
-- [[Day 75 - Active Directory Security]]
-- [[Day 76 - Infrastructure Lab]]
-- [[Day 77 - Infrastructure Review]]
+> [!tip] 5 минут после пятого занятия недели. Ничего длинного не пиши.
 
-## Итоги
-- Завершено дней:
-- Потрачено часов:
-- Выполнено лабораторных:
-- Средняя уверенность (0–5):
+## Занятия недели
+- [[Day 51 - SSRF Defenses]]
+- [[Day 52 - SSRF Practice and Review]]
+- [[Day 53 - File Upload Security]]
+- [[Day 54 - File Upload Validation]]
+- [[Day 55 - File Upload Practice]]
 
-## Что усвоил
--
+## Повтори слова недели · 5 мин
+Закрой правую колонку рукой и вспомни перевод.
 
-## Что было сложно
--
+| English | Русский |
+|---|---|
+| allowlist | список разрешённого |
+| validate | проверить |
+| outbound | исходящий |
+| restrict | ограничить |
+| bypass | обойти |
+| root cause | первопричина |
+| lab | лаборатория |
+| describe | описать |
+| remediation | исправление |
+| solution | решение |
+| upload | загрузить на сервер |
+| extension | расширение файла |
+| size | размер |
+| file type | тип файла |
+| store | хранить |
+| isolate | изолировать |
+| signature | сигнатура (подпись файла) |
+| rename | переименовать |
+| web root | папка сайта |
+| limit | ограничение |
+| bypass | обход |
+| restriction | ограничение |
+| explain | объяснить |
+| condition | условие |
+| secure | безопасный |
 
-## Что повторить
-- [ ] 
+## Итог
+- **Что повторить:** 
 
-## План на следующую неделю
-- [ ] 
-- [ ] 
-- [ ]
+Поставь галочку `done` в свойствах.
