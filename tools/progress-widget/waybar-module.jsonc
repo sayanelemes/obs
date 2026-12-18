@@ -1,0 +1,7 @@
+// Вставь в ~/.config/waybar/config.jsonc и добавь "custom/pentest" в modules-left или modules-right.
+"custom/pentest": {
+  "exec": "~/.local/bin/pentest-progress.py --waybar",
+  "return-type": "json",
+  "interval": 300,
+  "on-click": "~/.local/bin/pentest-progress.py --notify"
+}
