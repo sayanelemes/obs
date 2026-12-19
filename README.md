@@ -1,39 +1,23 @@
-# 90 Days of Pentesting — облегчённая версия
+# Cybersecurity Learning Log
 
-Хранилище Obsidian для самостоятельного изучения пентеста. Темы и порядок те же, что в исходной программе. Поменялся ритм.
+My notes and tools from learning cybersecurity.
 
-## Ритм
-- 5 занятий в неделю, вечером, 18 недель.
-- Обычное занятие ~30 мин, главное (⭐ Core, 28 штук) ~40 мин.
-- Каждое занятие: английский 5 мин → главный источник 8–10 мин → практика 15–25 мин → заметка из 3 строк.
-- Плюс отдельный английский 20–30 мин в те же дни, с 22 декабря (`08 English/English Plan.md`). Весь вечер 50–70 мин.
-- Отметки — свойства `done` (пентест) и `english` в заметке занятия.
-- Пропуск не страшен: открываешь следующее занятие, ничего не догоняешь.
+## Focus
+- **Base:** penetration testing (networks, Linux, web, Active Directory).
+- **Specialization:** hardware security (ESP32, RFID, radio, firmware).
 
-## Что где
-- `00 Dashboard/Start Here.md` — стартовая страница и следующее занятие.
-- `01 Roadmap/Progress Tracker.md` — расписание по неделям и таблица прогресса.
-- `01 Roadmap/Трекер.base` — таблица прогресса (встроенные «Базы» Obsidian, плагины не нужны).
-- `02 Daily/` — 90 занятий.
-- `03 Reviews/` — 18 коротких обзоров недели с 25 английскими словами.
-- `04 Resources/English Words.md` — все 450 английских слов по занятиям.
-- `05 Templates/` — шаблоны.
-- `07 Bonus Career/` — бонусные дни 91–95, по желанию.
-- `08 English/English Plan.md` — отдельный блок английского и темы грамматики B1–B2 по неделям.
+## How I learn
+- Practice first: TryHackMe labs (Pre Security → Jr Penetration Tester).
+- These notes are my reference: 90 lessons, short notes after each one.
+- Home lab on a second laptop (coming next).
 
-## Импорт
-Вариант 1, в своё хранилище: закрой Obsidian, замени папки `00`–`05`, `README.md` и добавь папку `08 English` из архива. Папки `06`, `07`, `roadmap-конспекты` и `.obsidian` не изменились по содержанию.
+## Progress
+1/90 lessons done.
 
-Вариант 2, отдельно: распакуй архив, в Obsidian выбери **Open folder as vault** и укажи папку.
-
-## Если «Базы» не работают
-«Базы» есть в Obsidian 1.9 и новее. На старой версии обнови Obsidian или поставь Dataview и вставь запрос:
-
-```dataview
-TABLE week, minutes, done
-FROM "02 Daily"
-SORT day ASC
-```
-
-## Важно
-Программа предназначена для обучения в собственных лабораториях и на системах, на тестирование которых есть разрешение. Не публикуй секреты, токены и персональные данные.
+## Structure
+- `00 Dashboard` — start page and progress
+- `02 Daily` — 90 lessons
+- `03 Reviews` — weekly reviews
+- `04 Resources` — links and English terms
+- `06 Portfolio` — portfolio checklist
+- `tools/progress-widget` — small Python progress widget for Linux

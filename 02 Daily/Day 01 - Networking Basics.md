@@ -29,7 +29,7 @@ tags:
 Прочитай вслух: *My laptop connects to the internet through the router, which is the default gateway.*
 
 ## 2. Источник · 8–10 мин
-⭐ [www.cloudflare.com](https://www.cloudflare.com/learning/network-layer/what-is-a-computer-network/)
+⭐ [www.cloudflare.com](https://www.cloudflare.com/learning/network-layer/what-is-a-wan/)
 
 ## 3. Практика · 15 мин
 Посмотри IP и MAC своего устройства; определи интерфейс и шлюз. Не публикуй публичный IP.
