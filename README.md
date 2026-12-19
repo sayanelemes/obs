@@ -14,6 +14,12 @@ My notes and tools from learning cybersecurity.
 ## Progress
 1/90 lessons done.
 
+## Diary
+Days logged: 0 · Last entry: —
+
+Latest:
+- (new entries appear here)
+
 ## Structure
 - `00 Dashboard` — start page and progress
 - `02 Daily` — 90 lessons
