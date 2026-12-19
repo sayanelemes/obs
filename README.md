@@ -20,6 +20,9 @@ Days logged: 0 · Last entry: —
 Latest:
 - (new entries appear here)
 
+## TryHackMe
+Profile: https://tryhackme.com/p/snylms
+
 ## Structure
 - `00 Dashboard` — start page and progress
 - `02 Daily` — 90 lessons
