@@ -21,6 +21,8 @@ Latest:
 - (new entries appear here)
 
 ## TryHackMe
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-snylms-red?logo=tryhackme&logoColor=white)](https://tryhackme.com/p/snylms)
+
 Profile: https://tryhackme.com/p/snylms
 
 ## Structure
