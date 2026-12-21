@@ -15,10 +15,10 @@ My notes and tools from learning cybersecurity.
 1/90 lessons done.
 
 ## Diary
-Days logged: 0 · Last entry: —
+Days logged: 1 · Last entry: 21.12.2026
 
 Latest:
-- (new entries appear here)
+- [21.12.2026](09%20Diary/2026-12-21.md)
 
 ## TryHackMe
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-snylms-red?logo=tryhackme&logoColor=white)](https://tryhackme.com/p/snylms)
