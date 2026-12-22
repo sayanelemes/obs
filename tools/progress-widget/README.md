@@ -3,10 +3,17 @@
 Показывает прогресс прямо из этого хранилища: сколько занятий с `done: true`, сколько сделано на этой неделе из 5 и какое занятие следующее.
 
 ```
-Пентест 1/90 ▓░░░░░░░░░ · THM 3 · дневник 1 · неделя 0/5 · дальше занятие 02: OSI and TCP-IP
+пентест                   1/90
+[=                           ]
+
+неделя   0 из 5
+thm      3 комнаты
+
+дальше   2. OSI and TCP-IP
+комната  Networking Concepts
 ```
 
-«THM» — отмеченные строки `- [x]` в `10 TryHackMe/Rooms.md`, «дневник» — заметки вида `2026-12-21.md` в `09 Diary`.
+«thm» — отмеченные строки `- [x]` в `10 TryHackMe/Rooms.md`.
 
 «Неделя» считает занятия, у которых в свойстве `date` стоит дата с понедельника этой недели. Когда отмечаешь занятие, ставь дату (Claude ставит её сам, когда ты пишешь «сделал день N»).
 
@@ -48,7 +55,7 @@ pentest-progress.py
 killall waybar; waybar &
 ```
 
-При наведении открывается карточка: прогресс, этап, следующее занятие и его комната TryHackMe. Клик показывает уведомление.
+При наведении видны неделя, серия, следующее занятие и его комната. Клик показывает уведомление.
 
 ### Polybar (i3, bspwm)
 Вставь блок из `polybar-module.ini` в `~/.config/polybar/config.ini`, добавь `pentest` в `modules-right` и перезапусти polybar.
@@ -56,7 +63,7 @@ killall waybar; waybar &
 ### Conky (виджет на рабочем столе)
 
 ```
-sudo pacman -S conky ttf-jetbrains-mono
+sudo pacman -S conky
 mkdir -p ~/.config/conky
 cp tools/progress-widget/conky.conf ~/.config/conky/pentest.conf
 conky -c ~/.config/conky/pentest.conf &
