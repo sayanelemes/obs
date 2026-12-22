@@ -4,3 +4,4 @@
 .trash/
 .DS_Store
 .obsidian/plugins/git-vault-sync/data.json
+__pycache__/
