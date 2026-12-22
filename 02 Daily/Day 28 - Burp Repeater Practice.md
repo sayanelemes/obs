@@ -6,6 +6,7 @@ phase: "02 Recon and Tools"
 week: 6
 priority: core-20
 minutes: 40
+room: "Burp Suite: Repeater"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 25 мин
 Измени безвредный параметр собственного тестового приложения и сравни ответы.
+
+> [!example] Или комната TryHackMe: [Burp Suite: Repeater](https://tryhackme.com/room/burpsuiterepeater)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Burp Suite: Repeater — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Сравнение исходного и изменённого ответа.
 

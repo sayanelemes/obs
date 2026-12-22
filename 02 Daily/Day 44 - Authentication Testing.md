@@ -6,6 +6,7 @@ phase: "03 Web Pentesting"
 week: 9
 priority: core-20
 minutes: 40
+room: "Authentication Bypass"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 25 мин
 Пройди лабораторию PortSwigger по authentication.
+
+> [!example] Или комната TryHackMe: [Authentication Bypass](https://tryhackme.com/room/authenticationbypass)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Authentication Bypass — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Чек-лист тестирования входа.
 

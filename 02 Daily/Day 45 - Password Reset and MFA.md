@@ -29,7 +29,7 @@ tags:
 Прочитай вслух: *A reset link must work only once and expire quickly.*
 
 ## 2. Источник · 8–10 мин
-⭐ [owasp.org](https://owasp.org/www-project-web-security-testing-guide/)
+⭐ [owasp.org](https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/04-Authentication_Testing/09-Testing_for_Weak_Password_Change_or_Reset_Functionalities)
 
 ## 3. Практика · 15 мин
 Разбери сценарий восстановления пароля и предложи безопасную реализацию.

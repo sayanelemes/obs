@@ -6,6 +6,7 @@ phase: "02 Recon and Tools"
 week: 7
 priority: support-80
 minutes: 30
+room: "OWASP Juice Shop"
 done: false
 english: false
 date: 
@@ -33,6 +34,13 @@ tags:
 
 ## 3. Практика · 15 мин
 Разверни Juice Shop локально и проверь, что он не выставлен в публичный интернет.
+
+**На 2 вечера, а не на один:**
+1. развернуть Juice Shop локально и проверить, что он закрыт извне
+2. карта приложения и endpoints
+
+> [!example] Или комната TryHackMe: [OWASP Juice Shop](https://tryhackme.com/room/owaspjuiceshop)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] OWASP Juice Shop — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Карта приложения и endpoints.
 

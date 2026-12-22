@@ -6,6 +6,7 @@ phase: "03 Web Pentesting"
 week: 8
 priority: core-20
 minutes: 40
+room: "SQL Injection"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 25 мин
 Пройди вводную SQLi-лабораторию PortSwigger.
+
+> [!example] Или комната TryHackMe: [SQL Injection](https://tryhackme.com/room/sqlinjectionlm)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] SQL Injection — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Объяснение причины SQLi и безопасного исправления.
 

@@ -6,6 +6,7 @@ phase: "01 Foundation"
 week: 3
 priority: support-80
 minutes: 30
+room: "Putting it all together"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 15 мин
 Нарисуй путь запроса от браузера к backend и базе данных на примере своего учебного приложения.
+
+> [!example] Или комната TryHackMe: [Putting it all together](https://tryhackme.com/room/puttingitalltogether)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Putting it all together — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Схема client-server.
 

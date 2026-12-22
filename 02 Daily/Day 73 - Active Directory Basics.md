@@ -6,6 +6,7 @@ phase: "04 Infrastructure"
 week: 15
 priority: core-20
 minutes: 40
+room: "Active Directory Basics"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 25 мин
 Нарисуй схему простого домена и объясни роли компонентов.
+
+> [!example] Или комната TryHackMe: [Active Directory Basics](https://tryhackme.com/room/winadbasics)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Active Directory Basics — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Схема Active Directory.
 

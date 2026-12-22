@@ -6,6 +6,7 @@ phase: "01 Foundation"
 week: 3
 priority: core-20
 minutes: 40
+room: "Linux Fundamentals Part 2"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 25 мин
 Создай тестовые файлы и поэкспериментируй с правами в своей учётной записи.
+
+> [!example] Или комната TryHackMe: [Linux Fundamentals Part 2](https://tryhackme.com/room/linuxfundamentalspart2)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Linux Fundamentals Part 2 — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Таблица прав и примеры.
 

@@ -6,6 +6,7 @@ phase: "01 Foundation"
 week: 2
 priority: core-20
 minutes: 40
+room: "Linux Fundamentals Part 1"
 done: false
 english: false
 date: 
@@ -29,10 +30,13 @@ tags:
 Прочитай вслух: *Be careful: the rm command removes files without a recycle bin.*
 
 ## 2. Источник · 10 мин
-⭐ [linuxjourney.com](https://linuxjourney.com/)
+⭐ [ubuntu.com](https://ubuntu.com/desktop/docs/en/latest/tutorial/the-linux-command-line-for-beginners/)
 
 ## 3. Практика · 25 мин
 Создай тестовую структуру каталогов и выполни операции с файлами.
+
+> [!example] Или комната TryHackMe: [Linux Fundamentals Part 1](https://tryhackme.com/room/linuxfundamentalspart1)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Linux Fundamentals Part 1 — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Список команд с примерами.
 

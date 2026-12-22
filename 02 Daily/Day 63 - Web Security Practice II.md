@@ -29,10 +29,14 @@ tags:
 Прочитай вслух: *I updated my notes on my weakest topic.*
 
 ## 2. Источник · 8–10 мин
-⭐ [portswigger.net](https://portswigger.net/web-security)
+⭐ [portswigger.net](https://portswigger.net/web-security/all-labs)
 
 ## 3. Практика · 15 мин
 Реши одну-две лаборатории и обнови заметки по слабым темам.
+
+**На 2 вечера, а не на один:**
+1. одна лаборатория по слабой теме
+2. вторая (по желанию) и обновление заметок
 
 **Готово, когда:** Итоговый Web Security Review.
 

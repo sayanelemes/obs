@@ -6,6 +6,7 @@ phase: "01 Foundation"
 week: 1
 priority: core-20
 minutes: 40
+room: "Networking Core Protocols"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 25 мин
 Посмотри локальные listening ports через ss; сопоставь несколько портов с протоколами.
+
+> [!example] Или комната TryHackMe: [Networking Core Protocols](https://tryhackme.com/room/networkingcoreprotocols)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Networking Core Protocols — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Таблица портов и назначений.
 

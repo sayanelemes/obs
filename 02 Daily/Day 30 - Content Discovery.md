@@ -6,6 +6,7 @@ phase: "02 Recon and Tools"
 week: 6
 priority: core-20
 minutes: 40
+room: "Content Discovery"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 25 мин
 Изучи ffuf и выполняй упражнение только на локальной лаборатории.
+
+> [!example] Или комната TryHackMe: [Content Discovery](https://tryhackme.com/room/contentdiscovery)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Content Discovery — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Краткий разбор результатов и ложных срабатываний.
 

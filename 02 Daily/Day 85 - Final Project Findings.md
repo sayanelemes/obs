@@ -29,7 +29,7 @@ tags:
 Прочитай вслух: *I can reproduce this finding every time.*
 
 ## 2. Источник · 10 мин
-⭐ [owasp.org](https://owasp.org/www-project-web-security-testing-guide/)
+⭐ [owasp.org](https://owasp.org/www-project-web-security-testing-guide/v42/5-Reporting/)
 
 ## 3. Практика · 25 мин
 Повтори каждую предполагаемую находку; оставь только подтверждённые результаты.

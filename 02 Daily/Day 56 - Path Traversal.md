@@ -6,6 +6,7 @@ phase: "03 Web Pentesting"
 week: 12
 priority: core-20
 minutes: 40
+room: "File Inclusion"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 25 мин
 Пройди вводную лабораторию в PortSwigger.
+
+> [!example] Или комната TryHackMe: [File Inclusion](https://tryhackme.com/room/fileinc)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] File Inclusion — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Пример уязвимого дизайна и защиты.
 

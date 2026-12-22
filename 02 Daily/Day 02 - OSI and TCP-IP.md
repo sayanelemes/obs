@@ -6,6 +6,7 @@ phase: "01 Foundation"
 week: 1
 priority: support-80
 minutes: 30
+room: "Networking Concepts"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 15 мин
 Сопоставь уровни OSI и TCP/IP; нарисуй путь HTTP-запроса.
+
+> [!example] Или комната TryHackMe: [Networking Concepts](https://tryhackme.com/room/networkingconcepts)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Networking Concepts — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Таблица уровней и примеров.
 

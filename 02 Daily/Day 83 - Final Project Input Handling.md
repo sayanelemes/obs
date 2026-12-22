@@ -29,7 +29,7 @@ tags:
 Прочитай вслух: *Validate input and encode output.*
 
 ## 2. Источник · 8–10 мин
-⭐ [owasp.org](https://owasp.org/www-project-web-security-testing-guide/)
+⭐ [owasp.org](https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/07-Input_Validation_Testing/)
 
 ## 3. Практика · 15 мин
 Проверь обработку ввода на учебных сценариях; зафиксируй защитные меры.

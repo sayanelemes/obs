@@ -29,7 +29,7 @@ tags:
 Прочитай вслух: *Defenders monitor privileged accounts very closely.*
 
 ## 2. Источник · 8–10 мин
-⭐ [academy.hackthebox.com](https://academy.hackthebox.com/)
+⭐ [learn.microsoft.com](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/best-practices-for-securing-active-directory)
 
 ## 3. Практика · 15 мин
 Изучи defensive checklist; не тестируй реальные домены без разрешения.

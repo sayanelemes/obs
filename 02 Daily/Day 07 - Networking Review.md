@@ -29,7 +29,7 @@ tags:
 Прочитай вслух: *I found a gap in my knowledge, so I will review DNS again.*
 
 ## 2. Источник · 8–10 мин
-⭐ [www.wireshark.org](https://www.wireshark.org/docs/)
+⭐ [www.wireshark.org](https://www.wireshark.org/docs/wsug_html_chunked/ChWorkBuildDisplayFilterSection.html)
 
 ## 3. Практика · 15 мин
 Ответь на контрольные вопросы без конспекта; найди DNS и TCP в PCAP.

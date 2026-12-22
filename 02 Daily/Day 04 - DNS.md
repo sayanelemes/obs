@@ -6,6 +6,7 @@ phase: "01 Foundation"
 week: 1
 priority: support-80
 minutes: 30
+room: "DNS in Detail"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 15 мин
 Используй dig/nslookup для учебного домена; объясни цепочку DNS-разрешения.
+
+> [!example] Или комната TryHackMe: [DNS in Detail](https://tryhackme.com/room/dnsindetail)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] DNS in Detail — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Схема DNS и вывод команды без чувствительных данных.
 

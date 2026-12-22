@@ -29,7 +29,7 @@ tags:
 Прочитай вслух: *I mapped every entry point of the application.*
 
 ## 2. Источник · 8–10 мин
-⭐ [owasp.org](https://owasp.org/www-project-web-security-testing-guide/)
+⭐ [owasp.org](https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/01-Information_Gathering/)
 
 ## 3. Практика · 15 мин
 Исследуй только свою Juice Shop лабораторию; составь карту endpoints.

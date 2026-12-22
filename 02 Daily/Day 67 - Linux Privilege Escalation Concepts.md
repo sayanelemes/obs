@@ -6,6 +6,7 @@ phase: "04 Infrastructure"
 week: 14
 priority: core-20
 minutes: 40
+room: "Linux Privilege Escalation"
 done: false
 english: false
 date: 
@@ -29,10 +30,13 @@ tags:
 Прочитай вслух: *Privilege escalation means going from a normal user to root.*
 
 ## 2. Источник · 10 мин
-⭐ [tryhackme.com](https://tryhackme.com/)
+⭐ [tryhackme.com](https://tryhackme.com/room/linprivesc)
 
 ## 3. Практика · 25 мин
 Изучи учебный материал; составь список причин и способов защиты.
+
+> [!example] Или комната TryHackMe: [Linux Privilege Escalation](https://tryhackme.com/room/linprivesc)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Linux Privilege Escalation — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Схема причин и мер защиты.
 

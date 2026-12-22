@@ -6,6 +6,7 @@ phase: "02 Recon and Tools"
 week: 6
 priority: support-80
 minutes: 30
+room: "Tcpdump: The Basics"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 15 мин
 Сделай короткий захват к локальному сервису; не сохраняй приватный трафик.
+
+> [!example] Или комната TryHackMe: [Tcpdump: The Basics](https://tryhackme.com/room/tcpdump)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Tcpdump: The Basics — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Команды и описание PCAP.
 

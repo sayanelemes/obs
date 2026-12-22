@@ -6,6 +6,7 @@ phase: "04 Infrastructure"
 week: 14
 priority: support-80
 minutes: 30
+room: "Linux PrivEsc"
 done: false
 english: false
 date: 
@@ -29,10 +30,18 @@ tags:
 Прочитай вслух: *I gained a root shell in the beginner lab.*
 
 ## 2. Источник · 8–10 мин
-⭐ [tryhackme.com](https://tryhackme.com/)
+⭐ [tryhackme.com](https://tryhackme.com/room/linuxprivesc)
 
 ## 3. Практика · 15 мин
 Выполни beginner-level лабораторию; не используй техники вне неё.
+
+**На 3 вечера, а не на один:**
+1. начать лабораторию: найти, что можно проверить
+2. довести её до конца
+3. разбор одной ошибки конфигурации
+
+> [!example] Или комната TryHackMe: [Linux PrivEsc](https://tryhackme.com/room/linuxprivesc)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Linux PrivEsc — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Разбор одной ошибки конфигурации.
 

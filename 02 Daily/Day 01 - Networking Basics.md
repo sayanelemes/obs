@@ -8,7 +8,7 @@ priority: support-80
 minutes: 30
 done: true
 english: false
-date: 01.12.2026
+date: 2026-12-01
 tags:
   - pentesting/daily
   - pentesting

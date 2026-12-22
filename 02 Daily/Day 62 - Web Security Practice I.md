@@ -29,10 +29,14 @@ tags:
 Прочитай вслух: *I solved two labs without a walkthrough.*
 
 ## 2. Источник · 8–10 мин
-⭐ [portswigger.net](https://portswigger.net/web-security)
+⭐ [portswigger.net](https://portswigger.net/web-security/all-labs)
 
 ## 3. Практика · 15 мин
 Реши две лаборатории без пошагового walkthrough; запиши собственные выводы.
+
+**На 2 вечера, а не на один:**
+1. первая лаборатория и её разбор
+2. вторая лаборатория и её разбор
 
 **Готово, когда:** Два разбора лабораторий.
 

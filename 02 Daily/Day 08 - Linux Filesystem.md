@@ -29,7 +29,7 @@ tags:
 Прочитай вслух: *Most config files are stored in the /etc directory.*
 
 ## 2. Источник · 8–10 мин
-⭐ [linuxjourney.com](https://linuxjourney.com/)
+⭐ [linuxjourney.com](https://linuxjourney.com/lesson/filesystem-hierarchy)
 
 ## 3. Практика · 15 мин
 Найди указанные каталоги на своей системе; изучи несколько конфигурационных файлов без изменения.

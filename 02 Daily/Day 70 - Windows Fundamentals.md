@@ -6,6 +6,7 @@ phase: "04 Infrastructure"
 week: 14
 priority: support-80
 minutes: 30
+room: "Windows Fundamentals 1"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 15 мин
 Изучи компоненты на собственной Windows VM или учебном стенде.
+
+> [!example] Или комната TryHackMe: [Windows Fundamentals 1](https://tryhackme.com/room/windowsfundamentals1xbx)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Windows Fundamentals 1 — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Карта компонентов Windows.
 

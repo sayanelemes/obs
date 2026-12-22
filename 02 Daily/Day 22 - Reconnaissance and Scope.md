@@ -29,7 +29,7 @@ tags:
 Прочитай вслух: *Before any test, we agree on the scope with the client.*
 
 ## 2. Источник · 8–10 мин
-⭐ [owasp.org](https://owasp.org/www-project-web-security-testing-guide/)
+⭐ [owasp.org](https://owasp.org/www-project-web-security-testing-guide/v42/3-The_OWASP_Testing_Framework/)
 
 ## 3. Практика · 15 мин
 Составь scope для собственной лаборатории; перечисли разрешённые IP/домены и исключения.

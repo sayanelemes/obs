@@ -6,6 +6,7 @@ phase: "01 Foundation"
 week: 3
 priority: support-80
 minutes: 30
+room: "Linux Fundamentals Part 3"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 15 мин
 Посмотри процессы и состояние служб; прочитай журнал своей системы.
+
+> [!example] Или комната TryHackMe: [Linux Fundamentals Part 3](https://tryhackme.com/room/linuxfundamentalspart3)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Linux Fundamentals Part 3 — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Объяснение разницы процесса и службы.
 

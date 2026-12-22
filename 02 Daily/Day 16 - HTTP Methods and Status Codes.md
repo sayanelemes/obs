@@ -6,6 +6,7 @@ phase: "01 Foundation"
 week: 4
 priority: core-20
 minutes: 40
+room: "HTTP in Detail"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 25 мин
 Посмотри запросы к локальному приложению; объясни выбранные методы и ответы.
+
+> [!example] Или комната TryHackMe: [HTTP in Detail](https://tryhackme.com/room/httpindetail)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] HTTP in Detail — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Таблица методов и статус-кодов.
 

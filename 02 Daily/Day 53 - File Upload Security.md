@@ -6,6 +6,7 @@ phase: "03 Web Pentesting"
 week: 11
 priority: support-80
 minutes: 30
+room: "Upload Vulnerabilities"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 15 мин
 Изучи учебную лабораторию и модель безопасной загрузки.
+
+> [!example] Или комната TryHackMe: [Upload Vulnerabilities](https://tryhackme.com/room/uploadvulns)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Upload Vulnerabilities — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Схема безопасной загрузки.
 

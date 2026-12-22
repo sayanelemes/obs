@@ -6,6 +6,7 @@ phase: "02 Recon and Tools"
 week: 6
 priority: core-20
 minutes: 40
+room: "Burp Suite: The Basics"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 25 мин
 Настрой Burp для браузера и локальной лаборатории; перехвати запрос своего приложения.
+
+> [!example] Или комната TryHackMe: [Burp Suite: The Basics](https://tryhackme.com/room/burpsuitebasics)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Burp Suite: The Basics — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Заметка о перехваченном запросе.
 

@@ -6,6 +6,7 @@ phase: "03 Web Pentesting"
 week: 10
 priority: core-20
 minutes: 40
+room: "IDOR"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 25 мин
 Создай два тестовых аккаунта в лаборатории и составь тест-кейс проверки доступа.
+
+> [!example] Или комната TryHackMe: [IDOR](https://tryhackme.com/room/idor)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] IDOR — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Тест-кейс BOLA/IDOR.
 

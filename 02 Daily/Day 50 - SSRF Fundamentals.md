@@ -6,6 +6,7 @@ phase: "03 Web Pentesting"
 week: 10
 priority: core-20
 minutes: 40
+room: "Intro to SSRF"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 25 мин
 Изучи вводную SSRF-лабораторию PortSwigger.
+
+> [!example] Или комната TryHackMe: [Intro to SSRF](https://tryhackme.com/room/ssrfqi)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Intro to SSRF — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Схема SSRF и потенциальных последствий.
 

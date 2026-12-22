@@ -29,7 +29,7 @@ tags:
 Прочитай вслух: *BOLA is the number one risk in the OWASP API Top 10.*
 
 ## 2. Источник · 8–10 мин
-⭐ [owasp.org](https://owasp.org/API-Security/)
+⭐ [owasp.org](https://owasp.org/API-Security/editions/2023/en/0x11-t10/)
 
 ## 3. Практика · 15 мин
 Выбери учебный API и составь список рисков по OWASP API Top 10.

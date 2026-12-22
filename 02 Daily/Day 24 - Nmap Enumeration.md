@@ -6,6 +6,7 @@ phase: "02 Recon and Tools"
 week: 5
 priority: support-80
 minutes: 30
+room: "Nmap Basic Port Scans"
 done: false
 english: false
 date: 
@@ -29,10 +30,13 @@ tags:
 Прочитай вслух: *An outdated version does not always mean the service is vulnerable.*
 
 ## 2. Источник · 8–10 мин
-⭐ [nmap.org](https://nmap.org/book/man.html)
+⭐ [nmap.org](https://nmap.org/book/man-version-detection.html)
 
 ## 3. Практика · 15 мин
 Сопоставь порты и сервисы на учебной машине; не делай вывод об уязвимости только по версии.
+
+> [!example] Или комната TryHackMe: [Nmap Basic Port Scans](https://tryhackme.com/room/nmap02)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Nmap Basic Port Scans — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Таблица портов и сервисов.
 

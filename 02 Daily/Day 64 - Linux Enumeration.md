@@ -29,7 +29,7 @@ tags:
 Прочитай вслух: *Enumeration is the first step after you get access to a machine.*
 
 ## 2. Источник · 10 мин
-⭐ [academy.hackthebox.com](https://academy.hackthebox.com/)
+⭐ [tryhackme.com](https://tryhackme.com/room/linprivesc)
 
 ## 3. Практика · 25 мин
 Выполни безопасную инвентаризацию собственной учебной VM.

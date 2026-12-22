@@ -6,6 +6,7 @@ phase: "02 Recon and Tools"
 week: 5
 priority: core-20
 minutes: 40
+room: "Wireshark: The Basics"
 done: false
 english: false
 date: 
@@ -29,10 +30,13 @@ tags:
 Прочитай вслух: *I used a display filter to show only DNS traffic.*
 
 ## 2. Источник · 10 мин
-⭐ [www.wireshark.org](https://www.wireshark.org/docs/)
+⭐ [www.wireshark.org](https://www.wireshark.org/docs/wsug_html_chunked/ChWorkBuildDisplayFilterSection.html)
 
 ## 3. Практика · 25 мин
 Открой учебный PCAP или захвати собственный тестовый трафик; попробуй несколько display filters.
+
+> [!example] Или комната TryHackMe: [Wireshark: The Basics](https://tryhackme.com/room/wiresharkthebasics)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Wireshark: The Basics — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Три фильтра с объяснениями.
 

@@ -6,6 +6,7 @@ phase: "01 Foundation"
 week: 1
 priority: core-20
 minutes: 40
+room: "Intro to LAN"
 done: false
 english: false
 date: 
@@ -33,6 +34,9 @@ tags:
 
 ## 3. Практика · 25 мин
 Посмотри адреса и таблицу маршрутизации своей машины; разбери один CIDR-пример.
+
+> [!example] Или комната TryHackMe: [Intro to LAN](https://tryhackme.com/room/introtolan)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Intro to LAN — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Разбор IP/CIDR и маршрута.
 

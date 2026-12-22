@@ -6,6 +6,7 @@ phase: "04 Infrastructure"
 week: 16
 priority: support-80
 minutes: 30
+room: "Vulnversity"
 done: false
 english: false
 date: 
@@ -29,10 +30,18 @@ tags:
 Прочитай вслух: *I recorded every step in my lab notes.*
 
 ## 2. Источник · 8–10 мин
-⭐ [tryhackme.com](https://tryhackme.com/)
+⭐ [tryhackme.com](https://tryhackme.com/room/vulnversity)
 
 ## 3. Практика · 15 мин
 Выбери beginner lab TryHackMe или HTB Academy и документируй шаги.
+
+**На 3 вечера, а не на один:**
+1. разведка и первые шаги
+2. закончить лабораторию
+3. отчёт
+
+> [!example] Или комната TryHackMe: [Vulnversity](https://tryhackme.com/room/vulnversity)
+> Пройди её вместо задания выше и добавь в [[Rooms]] строку `- [x] Vulnversity — ДД.ММ.ГГГГ`. Занятие засчитается само.
 
 **Готово, когда:** Отчёт о лаборатории.
 
