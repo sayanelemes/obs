@@ -1,5 +1,6 @@
 ---
 type: resource
+bandit_level: 9
 tags: [pentesting, games]
 ---
 

@@ -7,7 +7,7 @@ My notes and tools from learning cybersecurity.
 <!-- badges:start -->
 
 ![Lessons](https://img.shields.io/badge/lessons-2%2F90-2ea44f)
-![TryHackMe rooms](https://img.shields.io/badge/TryHackMe_rooms-3-c11111?logo=tryhackme&logoColor=white)
+![TryHackMe rooms](https://img.shields.io/badge/TryHackMe_rooms-4-c11111?logo=tryhackme&logoColor=white)
 ![Diary](https://img.shields.io/badge/diary_entries-1-1f6feb)
 
 <!-- badges:end -->
@@ -38,6 +38,7 @@ My notes and tools from learning cybersecurity.
 ## 🚩 Latest TryHackMe rooms
 <!-- rooms:start -->
 
+- Inside a Computer System · 21.12.2026
 - Careers in Cyber · 21.12.2026
 - Defensive Security Intro · 21.12.2026
 - Offensive Security Intro · 21.12.2026
