@@ -18,12 +18,11 @@
 
 ## Установка
 
-1. Положи скрипт в PATH:
+1. Сделай ссылку на скрипт (если хранилище не в `~/obs`, поправь путь). Со ссылкой виджет обновляется вместе с хранилищем:
 
 ```
 mkdir -p ~/.local/bin
-cp tools/progress-widget/pentest-progress.py ~/.local/bin/
-chmod +x ~/.local/bin/pentest-progress.py
+ln -sf ~/obs/tools/progress-widget/pentest-progress.py ~/.local/bin/pentest-progress.py
 ```
 
 2. Если хранилище лежит не в `~/obs`, укажи путь (например в `~/.bashrc` или `~/.zshrc`, а для waybar лучше в конфиге запуска сессии):
@@ -47,7 +46,7 @@ pentest-progress.py
 killall waybar; waybar &
 ```
 
-Клик по модулю показывает уведомление.
+При наведении видны этап, следующее занятие и его комната TryHackMe. Клик показывает уведомление.
 
 ### Polybar (i3, bspwm)
 Вставь блок из `polybar-module.ini` в `~/.config/polybar/config.ini`, добавь `pentest` в `modules-right` и перезапусти polybar.
