@@ -1,0 +1,12 @@
+/* Добавь в конец ~/.config/waybar/style.css */
+#custom-pentest {
+  margin: 4px 6px;
+  padding: 0 12px;
+  border-radius: 10px;
+  background: alpha(#7ee787, 0.10);
+}
+#custom-pentest:hover { background: alpha(#7ee787, 0.22); }
+/* Сегодня занимался */
+#custom-pentest.today { background: alpha(#7ee787, 0.22); }
+/* Цель недели выполнена */
+#custom-pentest.goal { background: #7ee787; color: #121212; }

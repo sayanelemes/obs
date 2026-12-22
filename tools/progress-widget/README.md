@@ -42,13 +42,13 @@ pentest-progress.py
 Дальше выбери то, чем пользуешься.
 
 ### Waybar (Hyprland, Sway, Omarchy)
-Вставь блок из `waybar-module.jsonc` в `~/.config/waybar/config.jsonc`, добавь `"custom/pentest"` в `modules-right`, затем:
+Вставь блок из `waybar-module.jsonc` в `~/.config/waybar/config.jsonc`, добавь `"custom/pentest"` в `modules-right`. Содержимое `waybar-style.css` добавь в конец `~/.config/waybar/style.css`, затем:
 
 ```
 killall waybar; waybar &
 ```
 
-При наведении видны этап, следующее занятие и его комната TryHackMe. Клик показывает уведомление.
+При наведении открывается карточка: прогресс, этап, следующее занятие и его комната TryHackMe. Клик показывает уведомление.
 
 ### Polybar (i3, bspwm)
 Вставь блок из `polybar-module.ini` в `~/.config/polybar/config.ini`, добавь `pentest` в `modules-right` и перезапусти polybar.
@@ -56,7 +56,7 @@ killall waybar; waybar &
 ### Conky (виджет на рабочем столе)
 
 ```
-sudo pacman -S conky
+sudo pacman -S conky ttf-jetbrains-mono
 mkdir -p ~/.config/conky
 cp tools/progress-widget/conky.conf ~/.config/conky/pentest.conf
 conky -c ~/.config/conky/pentest.conf &
