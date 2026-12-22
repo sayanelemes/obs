@@ -7,9 +7,9 @@ week: 1
 priority: support-80
 minutes: 30
 room: "Networking Concepts"
-done: false
+done: true
 english: false
-date: 
+date: 22.12.2026
 tags:
   - pentesting/daily
   - pentesting

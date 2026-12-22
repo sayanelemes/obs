@@ -6,7 +6,7 @@ My notes and tools from learning cybersecurity.
 
 <!-- badges:start -->
 
-![Lessons](https://img.shields.io/badge/lessons-1%2F90-2ea44f)
+![Lessons](https://img.shields.io/badge/lessons-2%2F90-2ea44f)
 ![TryHackMe rooms](https://img.shields.io/badge/TryHackMe_rooms-3-c11111?logo=tryhackme&logoColor=white)
 ![Diary](https://img.shields.io/badge/diary_entries-1-1f6feb)
 
@@ -23,11 +23,11 @@ My notes and tools from learning cybersecurity.
 ## 📈 Progress
 <!-- progress:start -->
 
-**1 of 90 lessons** `▓░░░░░░░░░` 1%
+**2 of 90 lessons** `▓░░░░░░░░░` 2%
 
 | Stage | Progress | Lessons |
 |---|---|---:|
-| 🌐 Foundation | `▓░░░░░░░░░` | 1/21 |
+| 🌐 Foundation | `▓░░░░░░░░░` | 2/21 |
 | 🔎 Recon & Tools | `░░░░░░░░░░` | 0/14 |
 | 🕸️ Web Pentesting | `░░░░░░░░░░` | 0/28 |
 | 🖥️ Infrastructure | `░░░░░░░░░░` | 0/14 |
