@@ -67,4 +67,5 @@ My notes and tools from learning cybersecurity.
 | [`06 Portfolio`](06%20Portfolio) | Portfolio checklist |
 | [`09 Diary`](09%20Diary) | Short learning diary |
 | [`10 TryHackMe`](10%20TryHackMe) | Finished rooms |
+| [`tools/progress-page`](tools/progress-page) | Progress page, open `index.html` in a browser |
 | [`tools/progress-widget`](tools/progress-widget) | Python progress widget for Linux |

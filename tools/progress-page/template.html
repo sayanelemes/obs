@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пентест: 90 занятий</title>
+<meta name="description" content="Прогресс по 90 занятиям пентеста: следующее занятие, комнаты TryHackMe и полный список.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./page.css">
+</head>
+<body>
+<header class="bar">
+<div class="container">
+<h1>Пентест, 90 занятий</h1>
+<nav aria-label="Ссылки">
+<a href="https://github.com/sayanelemes/obs">GitHub</a>
+<a href="https://tryhackme.com/p/snylms">TryHackMe</a>
+</nav>
+</div>
+</header>
+<main class="container">
+<div class="top">
+<section class="next">
+{{next}}
+</section>
+<section aria-labelledby="stats-title">
+<h2 id="stats-title">Где я сейчас</h2>
+{{stats}}
+</section>
+</div>
+<section class="ledger" aria-labelledby="ledger-title">
+<div class="ledger-head">
+<h2 id="ledger-title">Все занятия</h2>
+<fieldset class="tray" id="filter" hidden>
+<legend class="visually-hidden">Показать занятия</legend>
+<input type="radio" name="show" id="f-all" value="all" checked><label for="f-all">Все</label>
+<input type="radio" name="show" id="f-left" value="left"><label for="f-left">Осталось</label>
+<input type="radio" name="show" id="f-core" value="core"><label for="f-core">Главные</label>
+<input type="radio" name="show" id="f-room" value="room"><label for="f-room">С комнатой</label>
+<input type="radio" name="show" id="f-done" value="done"><label for="f-done">Пройдено</label>
+</fieldset>
+</div>
+<table>
+<thead><tr><th scope="col">Номер</th><th scope="col">Тема</th><th scope="col">Комната TryHackMe</th><th scope="col">Время</th><th scope="col">Отметка</th></tr></thead>
+{{table}}
+</table>
+<p class="empty" id="empty" role="status" hidden>Здесь пока пусто. Отметь занятие в хранилище, и оно появится в этом списке.</p>
+</section>
+</main>
+<script src="./page.js"></script>
+</body>
+</html>
