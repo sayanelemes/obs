@@ -48,6 +48,7 @@ tags:
 | [[90-Day Roadmap]] | [[Lab Notes Template]] | [[English Words]] |
 | [[80-20 Pareto Guide]] | [[Pentest Report Template]] | |
 | [[Resource Library]] | [[Portfolio Checklist]] | |
+| | [[Games]] | |
 
 Шаблоны: [[Daily Note Template]] · [[Diary Template]] · [[Weekly Review Template]]
 Бонус, по желанию: [[Day 91 - Technical Resume]]
