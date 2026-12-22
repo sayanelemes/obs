@@ -69,6 +69,8 @@ cp tools/progress-widget/conky.conf ~/.config/conky/pentest.conf
 conky -c ~/.config/conky/pentest.conf &
 ```
 
+Виджет показывает то же, что страница прогресса: следующее занятие с заданием, счётчики, этапы и четыре занятия после него.
+
 На Wayland conky может показываться не везде, там удобнее waybar.
 
 ### Уведомление каждый вечер в 19:00
